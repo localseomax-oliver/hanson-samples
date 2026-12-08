@@ -1,0 +1,221 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Hanson Service Page: Panel, Hanson fonts and colours</title><style>
+:root{color-scheme:light}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg,#fff);overflow-x:clip}
+.tp{color:var(--ink);font:17px/1.6 var(--body);background:var(--bg)}
+.tp *{box-sizing:border-box}.tp [hidden]{display:none!important}
+.tp img{display:block;width:100%;height:100%;object-fit:cover}
+.tp a{color:var(--link)}
+.tp section{padding:92px max(24px,calc(50vw - 590px))}
+.tp h1,.tp h2,.tp h3{font-family:var(--head);color:var(--hc);line-height:1.15;margin:0 0 16px;text-wrap:balance}
+.tp h3{font-size:20px;margin-bottom:6px}
+.tp p{margin:0 0 16px;text-wrap:pretty}
+.tp .head{max-width:680px;margin-bottom:40px}.tp .head p{font-size:19px}
+.tp .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.tp .btns.c{justify-content:center}
+.tp .head.rvc{display:block;max-width:760px;margin-inline:auto;text-align:center}.tp .head.rvc h2{margin:0 0 10px}.tp .head.rvc p{margin:0 auto}
+.tp .revs[data-slider]{margin-inline:auto;text-align:center}.tp .revs[data-slider] .rev{align-items:center}.tp .revs[data-slider]~.snav{justify-content:center}
+.tp .ic{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:color-mix(in srgb,var(--tick,var(--a)) 16%,transparent);color:var(--tick,var(--a))}
+.tp .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tp .ico{gap:12px}.tp .ico li{display:flex;gap:14px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:var(--ri);font-weight:600;line-height:1.35}.tp .ico li:before{display:none}
+.tp .values.ico{grid-template-columns:1fr 1fr}
+.tp .stats b{white-space:nowrap}.tp .stats .ic,.tp .tiles2 .ic{display:inline-grid;width:54px;height:54px;border-radius:50%;background:color-mix(in srgb,currentColor 15%,transparent);color:inherit;margin:0 0 12px;line-height:0}.tp .stats b .ic,.tp .tiles2 b .ic{display:grid}.tp .stats{text-wrap:balance}.tp .stats .ic svg,.tp .tiles2 .ic svg{width:27px;height:27px;stroke-width:1.7}
+.tp .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:var(--rb);border:2px solid var(--a);font:700 16px var(--body);text-decoration:none;white-space:nowrap}
+.tp .btn.p{background:var(--a);color:var(--on)}.tp .btn.s{background:transparent;color:var(--a)}
+.tp .btn:hover{filter:brightness(.92)}
+.tp :is(a,button,summary,figure,input,select,textarea):focus-visible{outline:3px solid var(--focus,var(--a));outline-offset:3px}
+.tp .stars{color:var(--star,var(--a));letter-spacing:2px}
+.tp .trust{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tp .trust li{font-size:15px}.tp .trust b{display:block;font-family:var(--head);font-size:23px;color:var(--hc);line-height:1.25}
+.tp .quote{background:var(--card,#fff);color:var(--cink,var(--ink));border:1px solid var(--line);border-radius:var(--r);padding:26px 28px}
+.tp .quote h2{font-size:23px;margin-bottom:4px;color:var(--chc,var(--hc))}.tp .quote .fh{font-size:16px}
+.tp .quote .ql{font-weight:700;margin:0 0 12px}
+.tp .opts{display:grid;gap:8px}.tp .opts button{text-align:left;display:flex;justify-content:space-between;align-items:center;min-height:52px}.tp .opts button:after{content:"\2192"}
+.tp .opts button,.tp .tabs button,.tp .seg button,.tp .snav button{min-height:46px;padding:0 16px;border-radius:var(--rb);border:1.5px solid var(--a);background:transparent;color:var(--a);font:600 16px var(--body);cursor:pointer}
+.tp .opts button:hover{background:var(--a);color:var(--on)}
+.tp .quote label,.tp .tc label,.tp .ff label,.tp .find label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.tp .quote .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tp .quote .f{margin-bottom:14px;min-width:0}
+.tp :is(.quote,.tc,.ff,.find) :is(input,select,textarea){width:100%;min-height:48px;border:1px solid var(--field,#b9bec7);border-radius:var(--ri);padding:11px 14px;font:16px var(--body);color:#1c1c1c;background:#fff}
+.tp .quote textarea{min-height:76px;resize:vertical}
+.tp .quote button[type=submit],.tp .tc button{min-height:50px;padding:0 24px;border-radius:var(--rb);border:0;background:var(--a);color:var(--on);font:700 16px var(--body);cursor:pointer}
+.tp .quote button[type=submit]{width:100%}
+.tp .quote .sm{font-size:14px;margin:12px 0 0;opacity:.8}.tp .quote .done{margin:12px 0 0;font-weight:700}
+.tp .qback{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px;font-size:15px}
+.tp .qback button{all:unset;cursor:pointer;font-weight:700;padding:12px 0;text-decoration:underline}
+.tp .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.tp .split .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}
+.tp .split.flip .ph{order:2}.tp .split .ph.tall{aspect-ratio:4/5;max-width:460px;width:100%;justify-self:center}
+.tp .facts,.tp .values{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px 28px}.tp .facts{grid-template-columns:1fr 1fr}
+.tp .facts li,.tp .values li{position:relative;padding-left:28px;font-size:16px}
+.tp .facts li:before,.tp .values li:before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:2.5px solid var(--tick,var(--a));border-bottom:2.5px solid var(--tick,var(--a));transform:rotate(-45deg) translateY(-4px)}
+.tp .after{margin-top:20px}
+.tp .stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tp .stats b{display:block;font-family:var(--head);font-size:34px;line-height:1.1;color:var(--hc)}.tp .stats span{font-size:15px}
+.tp .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tp .rev{margin:0;background:var(--card,#fff);color:var(--cink,var(--ink));border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.tp .rev blockquote{margin:10px 0 0;font-size:16px}.tp .rev figcaption{margin-top:auto;padding-top:16px;font-weight:700;font-size:15px}
+.tp .rev figcaption span{display:block;font-weight:400;opacity:.75}
+.tp .snav{display:flex;align-items:center;gap:14px;margin-top:20px}
+.tp .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tp .gal figure{margin:0;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}.tp .gal.zoom figure{cursor:zoom-in}
+.tp dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1000px)}.tp dialog.lb::backdrop{background:rgba(10,14,22,.9)}
+.tp dialog.lb img{height:auto;max-height:82vh;object-fit:contain;border-radius:6px}
+.tp dialog.lb button{display:block;margin:12px auto 0;min-height:46px;padding:0 24px;border-radius:var(--rb);border:2px solid #fff;background:transparent;color:#fff;font:700 16px var(--body);cursor:pointer}
+.tp .areas{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px;max-width:520px}.tp .areas h3{font-size:16px;margin:0 0 10px}
+.tp .area{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tp .area li{background:var(--card,#fff);color:var(--cink,var(--ink));border:1px solid var(--line);border-radius:var(--rb);padding:10px 16px;font-size:15px}.tp .area a{font-weight:700}
+.tp .tc{margin-top:26px;max-width:440px}.tp .tc .tcr{display:flex;gap:8px}.tp .tc input{flex:1;min-width:0}.tp .tc p{margin:12px 0 0;font-size:16px}.tp .tc p a{font-weight:700}
+.tp .faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:stretch}.tp .faq>div:first-child{display:flex;flex-direction:column}
+.tp .faq .fill{flex:1;min-height:200px;margin-top:28px;border-radius:var(--r);overflow:hidden;position:relative}.tp .faq .fill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp .qcol{display:flex;flex-direction:column;gap:20px;align-self:stretch;min-width:0}.tp .qcol .proof{flex:1;display:flex;flex-direction:column;justify-content:center;gap:8px;border-radius:var(--r);padding:24px 28px;background:color-mix(in srgb,var(--tick,var(--a)) 12%,transparent)}
+.tp .qcol .proof b{font-size:18px}.tp .qcol .proof p{margin:0;font-size:17px}.tp .qcol .meta{list-style:none;margin:0;padding:22px 28px;display:grid;gap:14px;border:1px solid var(--line);border-radius:var(--r);font-size:16px}.tp .qcol .meta li{display:flex;gap:14px;align-items:center;overflow-wrap:anywhere}
+.tp .faq .cap{font-size:18px}.tp .faq .cap a{font-weight:700;white-space:nowrap}.tp .ff{margin-top:20px;max-width:340px}.tp .ff p{margin:10px 0 0;font-size:15px}
+.tp details{border-bottom:1px solid var(--line)}.tp details:first-child{border-top:1px solid var(--line)}
+.tp summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:19px 0;font:700 18px var(--head);color:var(--hc)}
+.tp summary::-webkit-details-marker{display:none}.tp summary:after{content:"+";font:400 26px/1 var(--body);color:var(--a)}
+.tp details[open] summary:after{content:"\2212"}.tp details div{padding:0 40px 18px 0}.tp details p{margin:0}
+.tp .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.tp .tabs button[aria-selected=true],.tp .seg button[aria-pressed=true]{background:var(--a);color:var(--on)}
+.tp .panel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.tp .panel + .panel{margin-top:56px;padding-top:56px;border-top:1px solid var(--line)}.tp .tabbed .panel + .panel{margin-top:0;padding-top:0;border-top:0}
+.tp .panel .intro p{font-size:19px}
+.tp .steps{list-style:none;margin:0;padding:0}.tp .steps li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:20px 0;border-top:1px solid var(--line)}
+.tp .steps li:first-child{border-top:0;padding-top:0}.tp .steps .n{font:700 24px/1.1 var(--head);color:var(--a);min-width:28px}.tp .steps p{margin:0;font-size:16px}
+.tp .svc{list-style:none;margin:0;padding:0}
+.tp .svc a{text-decoration:none;color:inherit;display:grid;grid-template-columns:auto 1fr auto;gap:8px 14px;align-items:start}
+.tp .svc p{margin:0;font-size:16px}.tp .svc .go{color:var(--a);font-size:22px;line-height:1.2}
+.tp .cta{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center}.tp .cta p{font-size:19px;max-width:52ch}
+.tp .cta .meta{list-style:none;font-size:17px;margin:0;padding:26px 28px;display:grid;gap:16px;align-self:stretch;align-content:space-between;border:1px solid rgba(127,127,127,.4);border-radius:var(--r)}.tp .cta .meta li{display:flex;gap:14px;align-items:center;overflow-wrap:anywhere}.tp .cta .ic{color:inherit;background:rgba(127,127,127,.24)}
+.tp .bar{display:none}
+.note{background:#fff7d6;color:#4a3b00;font:600 14px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center;border-bottom:1px solid #e9d98a}.note a{color:#4a3b00}
+.sh{background:var(--shbg,#fff);border-bottom:1px solid var(--line)}
+.sh .in{max-width:1228px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px;font:600 16px var(--body)}
+.sh img{height:52px;width:auto;border-radius:6px}.sh nav{display:flex;gap:24px;margin-left:auto}.sh nav a{color:var(--shink,var(--hc));text-decoration:none}
+.sh .tel{font-weight:700;color:var(--shink,var(--hc));white-space:nowrap}
+.sh .go{background:var(--a);color:var(--on);text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:var(--rb);white-space:nowrap}
+.sf{background:var(--foot,#14213a);color:#d5dbe4;font:15px/1.6 var(--body)}.sf .in{max-width:1228px;margin:0 auto;padding:40px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sf b{color:#fff;display:block;margin-bottom:6px}.sf .tag{grid-column:1/-1;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+@media(max-width:1023px){.tp .faq .fill{display:none}.tp .split,.tp .faq,.tp .panel,.tp .cta{grid-template-columns:1fr;gap:36px}.tp .split.flip .ph{order:0}.tp .revs{grid-template-columns:1fr}.tp .trust{grid-template-columns:1fr 1fr}.sh nav,.sh .go{display:none}.sh .in{justify-content:space-between}}
+@media(max-width:767px){.tp{font-size:16px;padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}.tp section{padding:56px 20px}
+.tp .quote{padding:20px}.tp .quote .row{grid-template-columns:1fr;gap:0}.tp .btns .btn{width:100%}
+.tp .facts,.tp .values.ico{grid-template-columns:1fr}.tp .cta .meta{padding:16px;font-size:15px;gap:12px}.tp .cta .meta .ic{width:36px;height:36px}.tp .areas{gap:12px}.tp .area li{padding:10px;font-size:14px}.tp .stats{grid-template-columns:1fr 1fr}.tp .gal{grid-template-columns:1fr 1fr}.tp .gal figure:first-child{grid-column:1/3}
+.tp .tabs button,.tp .seg button{flex:1 1 100%}
+.tp .bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--barbg,var(--a));padding-bottom:env(safe-area-inset-bottom,0px)}
+.tp .bar a{display:flex;align-items:center;justify-content:center;min-height:52px;color:var(--baron,var(--on));text-decoration:none;font:700 15px var(--body);border-left:1px solid rgba(127,127,127,.35)}.tp .bar a:first-child{border-left:0}
+.sf .in{grid-template-columns:1fr;padding-bottom:96px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tp *{transition:none!important}}
+
+.tp .mq{overflow:hidden;background:var(--mqbg);color:var(--mqink);padding:15px 0}
+.tp .mqt{display:flex;width:max-content;animation:mq 46s linear infinite}.tp .mq:hover .mqt{animation-play-state:paused}
+.tp .mqt>div{display:flex;flex:none}.tp .mq span{white-space:nowrap;padding-right:44px}
+.tp .mq span:before{content:"";display:inline-block;width:9px;height:9px;background:currentColor;transform:rotate(45deg);margin-right:44px;vertical-align:middle;opacity:.7}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tp .mqt{animation:none;width:auto}.tp .mqt>div{flex-wrap:wrap;row-gap:6px;padding:0 20px}.tp .mqt>div+div{display:none}}
+
+.tp .rate{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:0 0 16px}.tp .rate a{font-weight:700}
+.tp .hrs{font-size:15px;margin:14px 0 0}
+.tp .bar a:first-child{order:2;border-left:1px solid rgba(127,127,127,.35)}.tp .bar a:last-child{border-left:0}
+
+.b-11-panel{--bg:#fff}
+.t-11-panel,.b-11-panel .sh,.b-11-panel .sf{--body:Arial,"Helvetica Neue",Helvetica,sans-serif;--head:Arial,"Helvetica Neue",Helvetica,sans-serif;--ink:#1c2430;--hc:#1f314e;--a:#18d5d7;--on:#152238;--link:#36578c;--line:#d3dae4;--r:16px;--rb:10px;--ri:8px;--foot:#1f314e;--star:#18d5d7;--tick:#36578c;--shbg:#f1f4f8}
+.b-11-panel .sh{border-bottom:0}.b-11-panel .sh{--head:"DM Sans",Arial,sans-serif}
+.t-11-panel h1{font-size:clamp(30px,4.6vw,62px);font-weight:600;letter-spacing:-.02em;line-height:1.05}
+.t-11-panel h1 em{display:block;color:#36578c}
+.t-11-panel h2{font-size:clamp(28px,3.1vw,42px);font-weight:600;letter-spacing:-.015em}
+.t-11-panel h3{font-family:var(--body);font-weight:700;font-size:19px}.t-11-panel summary{font:700 18px var(--body)}
+.t-11-panel .btn.s{color:var(--hc);border-color:var(--hc)}
+.t-11-panel .hero{background:#f1f4f8;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-block:48px 64px}
+.t-11-panel .hero .lead{font-size:18px;max-width:48ch}
+.t-11-panel .shot{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:5/4}
+.t-11-panel .glass{position:absolute;left:14px;right:14px;bottom:14px;list-style:none;margin:0;padding:14px 20px;display:grid;grid-template-columns:1fr 1fr;gap:16px;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:16px;font-size:14px;color:#1c2430}
+.t-11-panel .glass b{display:block;font:700 19px var(--body);color:#1f314e}
+.t-11-panel .mix{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.t-11-panel .mix .facts{grid-template-columns:1fr}
+.t-11-panel .tiles2{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.t-11-panel .tiles2 li{border-radius:18px;overflow:hidden;min-height:176px;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:#f1f4f8}
+.t-11-panel .tiles2 li.ph{padding:0}.t-11-panel .tiles2 b{display:flex;flex-direction:column;flex:1;justify-content:space-between}.t-11-panel .tiles2 b .ic{margin:0}.t-11-panel .tiles2 li.d{background:#1f314e;color:#dbe3ee}.t-11-panel .tiles2 li.m{background:#36578c;color:#fff}
+.t-11-panel .tiles2 b{font:600 44px/1 var(--head);color:#1f314e;margin-bottom:6px}.t-11-panel .tiles2 .d b,.t-11-panel .tiles2 .m b{color:#fff}
+.t-11-panel .cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.t-11-panel .cards li{border-radius:18px;background:#f1f4f8}.t-11-panel .cards li:nth-child(3n+2){background:#36578c;color:#fff}.t-11-panel .cards li:nth-child(3n){background:#1f314e;color:#dbe3ee}
+.t-11-panel .cards li:nth-child(3n+2) h3,.t-11-panel .cards li:nth-child(3n) h3{color:#fff}
+.t-11-panel .cards a{display:flex;flex-direction:column;gap:8px;height:100%;padding:24px;text-decoration:none;color:inherit;--focus:#18d5d7}
+.t-11-panel .cards p{margin:0;font-size:15.5px}.t-11-panel .cards .go{margin-top:auto;font-size:22px}
+.t-11-panel section.tint{background:#f1f4f8}
+.t-11-panel .opts button,.t-11-panel .tabs button,.t-11-panel .snav button{border-color:var(--hc);color:var(--hc)}.t-11-panel .opts button:hover,.t-11-panel .tabs button[aria-selected=true]{background:var(--hc);color:#fff}
+.t-11-panel .steps .n{font-family:var(--head);color:#36578c;font-size:30px}
+.t-11-panel .revs.one{grid-template-columns:1fr;max-width:860px}.t-11-panel .revs.one .rev{background:transparent;border:0;padding:0}
+.t-11-panel .revs.one blockquote{font:500 clamp(21px,2.3vw,30px)/1.35 var(--head);color:var(--hc)}
+.t-11-panel .gal{grid-template-columns:1fr 1fr 1fr}.t-11-panel .gal figure{aspect-ratio:4/5}
+.t-11-panel section.final{background:#1f314e;color:#dbe3ee;--hc:#fff;--focus:#fff;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
+.t-11-panel .final>div>p{font-size:19px}.t-11-panel .final a{color:#fff}.t-11-panel .final .btn.s{color:#fff;border-color:#fff}.t-11-panel .final .meta{font-size:15px;margin-top:22px}
+.t-11-panel .final .quote{--hc:#1f314e;--chc:#1f314e;color:#1c2430;border:0;--focus:#18d5d7}.t-11-panel .final .quote a{color:#36578c}
+.t-11-panel .bar{--barbg:#1f314e;--baron:#fff}
+@media(max-width:1023px){.t-11-panel .hero,.t-11-panel .mix,.t-11-panel section.final{grid-template-columns:1fr;gap:32px}.t-11-panel .cards{grid-template-columns:1fr 1fr}}
+@media(max-width:767px){.t-11-panel .hero{padding-block:24px 44px}.t-11-panel .hero .lead{font-size:16px}.t-11-panel .cards{grid-template-columns:1fr}.t-11-panel .tiles2 li{min-height:140px;padding:16px}.t-11-panel .tiles2 b{font-size:34px}.t-11-panel .gal{grid-template-columns:1fr 1fr}.t-11-panel .gal figure:first-child{grid-column:1/3;aspect-ratio:16/10}.t-11-panel .glass{font-size:13px;padding:12px 14px}.t-11-panel .glass b{font-size:17px}}
+
+.tp .crumb{font-size:14px;margin:0 0 14px;opacity:.9}.tp .crumb a{color:inherit}
+.tp .feat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tp .feat li{display:flex;gap:14px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--card,transparent)}
+.tp .feat h3{margin:0 0 6px;font-size:19px}.tp .feat p{margin:0;font-size:16px}
+.tp .qsec{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:stretch}.tp .qsec>div:first-child p{font-size:19px}
+.tp .fillcol{display:flex;flex-direction:column}.tp .fillcol .fill{flex:1;min-height:240px;margin-top:24px;border-radius:var(--r);overflow:hidden;position:relative}
+.tp .fillcol .fill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp .after{margin-top:18px}
+@media(min-width:1024px){.tp ul.cards.three,.tp ul.bub.three{grid-template-columns:repeat(3,1fr)}}
+.tp[data-template^=service] h1,.tp[data-template^=location] h1{font-size:clamp(23px,3.5vw,50px)}
+.t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:clamp(19px,2.6vw,38px)}
+@media(max-width:359px){.t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:16.5px}.tp.tp.tp .ih.side h1{font-size:18px}}
+@media(max-width:480px){.t-8-pop.tp[data-template^=service] h1 em,.t-8-pop.tp[data-template^=location] h1 em{font-size:.7em}}
+.tp .feat.one{grid-template-columns:1fr;gap:18px;margin-top:22px}.tp .feat.one li{border:0;padding:0;background:none}
+.tp .split.st{align-items:stretch}.tp .split.st .ph{aspect-ratio:auto;min-height:320px;position:relative}.tp .split.st .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp .rate{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:0 0 16px}.tp .rate a{font-weight:700}.tp .hrs{font-size:15px;margin:14px 0 0}
+.tp section.ih{padding-block:60px}.tp .ih .lead{font-size:18px;max-width:58ch}.tp .ih h1{margin-bottom:14px}
+.tp .ih.dark{background:var(--foot,#1c2430);color:#e8edf3;--hc:#fff;--link:#fff;--focus:#fff}.tp .ih.dark h1{color:#fff}
+.tp .ih.dark .btn.s{color:#fff;border-color:rgba(255,255,255,.8)}.tp .ih.dark a:not(.btn){color:#fff}.tp .ih.dark .ic{background:rgba(255,255,255,.14);color:#fff}
+.tp .ih.form{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center}
+.tp .ih .chips{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;max-width:540px}
+.tp .ih .chips li{display:flex;gap:12px;align-items:center;font-size:14px;line-height:1.3}.tp .ih .chips b{display:block;font-size:17px}
+.tp .ih.dark .qcol{color:var(--ink);--hc:var(--foot,#1c2430);--link:var(--foot,#1c2430);--focus:var(--foot,#1c2430)}.tp .ih.dark .qcol a:not(.btn){color:inherit}
+.tp .ih .qcol .proof{background:#fff;color:var(--ink)}
+.tp .ih.side h1{color:var(--ink,#1c2430)}.tp.tp .ih.side h1{font-size:clamp(23px,2.7vw,38px)}.tp .ih.dark .rate .stars{color:#fff}.tp .ih.dark .qcol .stars{color:var(--star,var(--a))}
+.t-11-panel .ih.dark h1 em{color:inherit}.t-8-pop .ih.dark .btn.p{background:#35d0c0;color:#171a21}
+.tp .ih.center{position:relative;overflow:hidden;text-align:center;padding-block:76px}.tp .ih.center .bgp{position:absolute;inset:0}.tp .ih.center .bgp img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.tp .ih.center:before{content:"";position:absolute;inset:0;z-index:1;background:color-mix(in srgb,var(--foot,#1c2430) 82%,transparent)}
+.tp .ih.center .in{position:relative;z-index:2;max-width:840px;margin-inline:auto}.tp .ih.center .lead{margin-inline:auto}.tp .ih.center .btns,.tp .ih.center .rate{justify-content:center}
+.tp .ih.side{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:color-mix(in srgb,var(--tick,var(--a)) 9%,#fff)}
+.tp .ih.side .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}.tp .ih.side .ph img{width:100%;height:100%;object-fit:cover}
+.t-11-panel section.cta{background:var(--foot);color:#dbe3ee;--hc:#fff;--focus:#fff}.t-11-panel .cta a{color:#fff}.t-11-panel .cta .btn.s{color:#fff;border-color:#fff}.t-11-panel .cta .btn.p{color:var(--on)}.tp .panel .intro .btns{margin-top:20px}
+@media(max-width:1023px){.tp .ih.form,.tp .ih.side{grid-template-columns:1fr;gap:32px}.tp section.ih{padding-block:44px}.tp .split.st .ph{aspect-ratio:4/3;min-height:0}.tp .feat{grid-template-columns:1fr 1fr}.tp .feat.one{grid-template-columns:1fr}.tp .qsec{grid-template-columns:1fr;gap:28px}.tp .fillcol .fill{display:none}}
+@media(max-width:767px){.tp .feat{grid-template-columns:1fr}.tp .feat li{padding:18px}}
+.t-11-panel{--star:#36578c}</style></head><body class="b-11-panel"><div class="note">Panel layout, service page, in Hanson's own font (Arial) and colours. Not live. Same words, photos and facts as the current Hanson sample. Colours read from the live Hanson site. <a href="index.html">See all samples</a></div><header class="sh"><div class="in"><img src="img/logo.jpg" alt="Hanson Heating &amp; Cooling logo" width="74" height="56"><nav><a href="https://www.hansonheatingandcooling.com/">Home</a><a href="#services">Services</a><a href="https://www.hansonheatingandcooling.com/about">About</a><a href="https://www.hansonheatingandcooling.com/faqs">FAQs</a><a href="https://www.hansonheatingandcooling.com/contact">Contact</a></nav><span class="tel">(360) 470-3993</span><a class="go" href="#quote">Get a Free Estimate</a></div></header><main><div class="tp t-11-panel" data-template="service@11-panel">
+<section class="ih form dark"><div><p class="crumb"><a href="https://www.hansonheatingandcooling.com/">Home</a> / Furnace Installation / Elma, WA</p><h1>Furnace Installation <em>in Elma, WA</em></h1><div class="rate"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><a href="https://www.google.com/maps/place/?q=place_id:ChIJXZDx0YgvklQR-OjkKd370aU">5.0 from 14 Google reviews</a></div><p class="lead">Dependable, efficient furnaces for homes and businesses across Grays Harbor County, installed by EPA-certified local technicians who know our damp, chilly winters.</p><div class="btns"><a class="btn p" href="tel:360-470-3993">Call (360) 470-3993</a></div><p class="hrs">Mon to Fri, 8 AM to 4 PM. By appointment. We reply within one business day.</p><ul class="chips"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></i><span><b>5.0 ★</b>14 Google reviews</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span><b>Since 2018</b>Locally owned in Elma</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></i><span><b>EPA 608</b>Certified technicians</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i><span><b>10-Year</b>Parts warranty</span></li></ul></div><div class="qcol"><form class="quote" id="quote" data-quote novalidate><h2>Request a Free Quote</h2><p class="fh">Tell us what you need. Our team typically responds within one business day.</p><div class="qs1" hidden><p class="ql">What do you need? Step 1 of 2</p><div class="opts"><button type="button" data-v="A new system">A new system</button><button type="button" data-v="Repair or maintenance">Repair or maintenance</button><button type="button" data-v="Commercial HVAC">Commercial HVAC</button></div></div><div class="qs2"><p class="qback" hidden><button type="button">Back</button><span>Step 2 of 2</span></p><div class="row"><div class="f"><label for="q-name">Name</label><input id="q-name" autocomplete="name"></div><div class="f"><label for="q-phone">Phone</label><input id="q-phone" type="tel" autocomplete="tel"></div></div><div class="f"><label for="q-svc">Service</label><select id="q-svc"><option>A new system</option><option>Repair or maintenance</option><option>Commercial HVAC</option></select></div><button type="submit">Send My Request</button><p class="sm">Sample only. The real form is the site's own Duda form, which stays as it is.</p><p class="done" id="qdone" hidden>Sample form: nothing was sent.</p></div></form><div class="proof"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><b>5.0 from 14 Google reviews</b><p>“They walked me through all the options without overloading me on information.” David Jones</p></div></div></section>
+<section class="tint" id="services"><div class="head"><h2>Expert Furnace Installation Services</h2><p>Every home and building is different, and we treat it that way. Each furnace installation starts with a thorough evaluation of your space, comfort needs and budget.</p></div><ul class="feat"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></i><div><h3>Home Evaluation</h3><p>We check square footage, insulation, airflow design and local building requirements first.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></i><div><h3>Premium Equipment</h3><p>Authorized Trane and Mitsubishi dealer, and installer of Hisense, Daikin and Bosch systems.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/></svg></i><div><h3>Ductwork &amp; Venting</h3><p>Our technicians handle the ductwork and venting so air moves where your home needs it.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4-6"/></svg></i><div><h3>Precise Calibration</h3><p>Careful refrigerant charging and system calibration, so it performs at its best from day one.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 14.5V5a2 2 0 0 0-4 0v9.5a4 4 0 1 0 4 0z"/></svg></i><div><h3>Smart Thermostats &amp; Zoning</h3><p>Smart thermostat setup and zoning give you full control over comfort in every room.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></i><div><h3>ENERGY STAR Options</h3><p>Efficient furnaces that cut energy waste and lower utility costs year-round.</p></div></li></ul><div class="btns"><a class="btn p" href="#quote">Get a Free Quote</a></div></section>
+<section><div class="split"><div class="ph"><img src="img/heatpump-tech.jpg" alt="Hanson technician testing a Bosch heat pump with a meter" width="640" height="663" loading="lazy"></div><div><h2>A Local Team You Can Trust</h2><p>Since 2018, Hanson Heating &amp; Cooling has helped neighbors in Elma and Grays Harbor County stay warm. We live and work here, and we know the region’s wet winters and cold snaps.</p><ul class="facts ico"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i><span>Licensed, bonded and insured</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.5 5.4-1.5 6 0M15 10h3M15 14h3"/></svg></i><span>License #HANSOMS824KQ</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M8.5 13 7 22l5-3 5 3-1.5-9"/></svg></i><span>EPA Section 608 certified</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span>Grays Harbor, Thurston, Mason &amp; Lewis counties</span></li></ul><div class="btns"><a class="btn p" href="tel:360-470-3993">Call (360) 470-3993</a></div></div></div></section>
+<section class="tint"><div class="panel"><div class="intro"><h2>How Your Furnace Installation Works</h2><p>From the first visit to the follow-up, we handle every step with care and clear communication.</p><div class="btns"><a class="btn p" href="#quote">Get a Free Quote</a></div></div><ol class="steps"><li><span class="n">1</span><div><h3>Evaluate</h3><p>We look at your home, your current system and how you use each space.</p></div></li><li><span class="n">2</span><div><h3>Quote</h3><p>You get honest, upfront pricing with a full breakdown of equipment and labor.</p></div></li><li><span class="n">3</span><div><h3>Install</h3><p>Certified technicians fit, vent, charge and calibrate your new furnace.</p></div></li><li><span class="n">4</span><div><h3>Follow Up</h3><p>We check in after the install and stand behind the work with our warranty.</p></div></li></ol></div></section>
+<section><div class="head rvc"><h2>What Our Customers Say</h2><p>5.0 stars from 14 reviews on Google.</p></div><div class="revs" data-slider><figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Had new furnace and heat pump installed for a 2700 sq ft. House. They walked me through all the options without overloading me on information. Job was done quickly and efficiently.</blockquote><figcaption>David Jones<span>May 2026, Google</span></figcaption></figure><figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Nice people. Came in and fixed my furnace in less then 30 min. Also gave me some tips on how to conserve a little.</blockquote><figcaption>Dannelle Rademacher<span>October 2026, Google</span></figcaption></figure><figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Dale and Shawn nursed the heck out of our old system for years and did a fantastic job installing the new system. Priced fair.</blockquote><figcaption>Susan Johnson<span>May 2026, Google</span></figcaption></figure></div><div class="snav" hidden><button type="button" data-d="-1">Previous</button><span class="cnt" aria-live="polite"></span><button type="button" data-d="1">Next</button></div><div class="btns c"><a class="btn s" href="https://www.google.com/maps/place/?q=place_id:ChIJXZDx0YgvklQR-OjkKd370aU">Read all 14 reviews on Google</a></div></section>
+<section class="tint"><div class="split flip"><div><h2>Transparent Pricing and Financing</h2><p>No surprises, just honest, upfront pricing. Every quote shows the full cost of equipment, labor and installation.</p><ul class="facts ico"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i><span>10-year parts warranty</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></i><span>1-year labor warranty</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></i><span>Financing options available</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="9" cy="12" r="3"/><path d="M15 10h3M15 14h3"/></svg></i><span>Trane, Mitsubishi, Daikin, Bosch &amp; Hisense</span></li></ul><div class="btns"><a class="btn p" href="#quote">Get a Free Quote</a></div></div><div class="ph"><img src="img/ductless-cabin.jpg" alt="Bosch ductless unit under a wood ceiling" width="640" height="500" loading="lazy"></div></div></section>
+<section><div class="head"><h2>Related Heating Services</h2></div><ul class="cards three"><li data-g="new"><a href="https://www.hansonheatingandcooling.com/furnace-repair"><span class="tx"><h3>Furnace Repair</h3><p>Fast, honest fixes when your heat stops working.</p></span><span class="go" aria-hidden="true">→</span></a></li><li data-g="new"><a href="https://www.hansonheatingandcooling.com/furnace-maintenance"><span class="tx"><h3>Furnace Maintenance</h3><p>Yearly care that keeps your furnace running well.</p></span><span class="go" aria-hidden="true">→</span></a></li><li data-g="new"><a href="https://www.hansonheatingandcooling.com/heat-pump-installation"><span class="tx"><h3>Heat Pump Installation</h3><p>Efficient heating and cooling in one system.</p></span><span class="go" aria-hidden="true">→</span></a></li></ul></section>
+<section class="tint"><div class="faq"><div><h2>Furnace Installation FAQs</h2><p class="cap">Still have a question? Call <a href="tel:360-470-3993">(360) 470-3993</a>.</p><div class="fill"><img src="img/install-gauges.jpg" alt="Gauges connected during a new system installation" width="640" height="853" loading="lazy"></div></div><div class="qa"><details open><summary>Which Furnace Brands Do You Install?</summary><div><p>We are an authorized dealer for Trane and Mitsubishi, and we install Hisense, Daikin and Bosch systems.</p></div></details><details><summary>What Warranty Comes With a New Furnace?</summary><div><p>New installations come with a 10-year parts warranty and a 1-year labor warranty.</p></div></details><details><summary>Do You Offer Financing?</summary><div><p>Yes. We offer financing options to make upgrading your heating system easier.</p></div></details><details><summary>Which Areas Do You Serve?</summary><div><p>We are based in Elma and serve Grays Harbor, Thurston, Mason and Lewis counties.</p></div></details><details><summary>Can I Visit Your Office?</summary><div><p>Yes, by appointment only, at 516 W Eaton St, Elma, WA 98541.</p></div></details></div></div></section>
+<section class="cta"><div><h2>Ready for a Warmer Winter?</h2><p>Trust the certified team that knows your community, your climate and your comfort.</p><div class="btns"><a class="btn p" href="tel:360-470-3993">Call (360) 470-3993</a><a class="btn s" href="#quote">Get a Free Quote</a></div></div><ul class="meta"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><span>info@hansonheatingandcooling.com</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span>Mon to Fri, 8 AM to 4 PM</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span>By appointment only: 516 W Eaton St, Elma, WA 98541</span></li></ul></section>
+<dialog class="lb" aria-label="Photo"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><button type="button">Close</button></dialog><div class="bar"><a href="tel:360-470-3993">Call Now</a><a href="#quote">Free Quote</a></div></div></main><footer class="sf"><div class="in"><span class="tag">Stand-in footer. The real footer stays as it is.</span><div><b>Hanson Heating &amp; Cooling</b>516 W Eaton St, Elma, WA 98541</div><div><b>Contact</b>(360) 470-3993<br>info@hansonheatingandcooling.com</div><div><b>Hours</b>Mon to Fri: 8:00 AM to 4:00 PM<br>Sat and Sun: Closed</div></div></footer><script>(function(){var r=document.querySelector('.tp');if(!r)return;function $(s,c){return (c||r).querySelector(s)}function $$(s,c){return [].slice.call((c||r).querySelectorAll(s))}
+var f=$('[data-quote]');if(f){var s1=$('.qs1',f),s2=$('.qs2',f),sel=$('select',f),bk=$('.qback',f);
+var step=function(n,focus){s1.hidden=n!==1;s2.hidden=n!==2;if(n===2&&focus!==false)$('#q-name',f).focus({preventScroll:true});};bk.hidden=false;step(1);
+s1.addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;sel.value=b.getAttribute('data-v');step(2);});
+$('button',bk).addEventListener('click',function(){step(1);$('button',s1).focus();});
+f.addEventListener('submit',function(e){e.preventDefault();$('#qdone',f).hidden=false;});}
+$$('[data-tabs]').forEach(function(w){var tl=$('.tabs',w),tabs=$$('[role=tab]',tl);function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+tl.hidden=false;w.classList.add('tabbed');show(tabs[0]);tl.addEventListener('click',function(e){var t=e.target.closest('[role=tab]');if(t)show(t);});
+tl.addEventListener('keydown',function(e){var i=tabs.indexOf(document.activeElement),d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(i<0||!d)return;e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];show(n);n.focus();});});
+var tc=$('[data-towncheck]');if(tc)tc.addEventListener('submit',function(e){e.preventDefault();var v=$('input',tc).value.trim().toLowerCase(),y=$('[data-yes]',tc),n=$('[data-no]',tc),hit=null;
+$$('datalist option',tc).forEach(function(o){if(v&&o.value.toLowerCase()===v)hit=o.value;});if(hit)$('[data-town]',y).textContent=hit;y.hidden=!hit;n.hidden=!!hit;});
+var g=$('[data-lightbox]'),d=$('dialog.lb');if(g&&d&&d.showModal){g.classList.add('zoom');var big=$('img',d);$$('figure',g).forEach(function(fg){fg.tabIndex=0;fg.setAttribute('role','button');
+function open(){var im=$('img',fg);big.src=im.currentSrc||im.src;big.alt=im.alt;d.showModal();}fg.addEventListener('click',open);fg.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+d.addEventListener('click',function(e){if(e.target===d||e.target.closest('button'))d.close();});}
+var sb=$('[data-search]');if(sb){var items=$$('[data-k]',document.getElementById(sb.getAttribute('data-search'))),none=$('[data-nomatch]');
+sb.addEventListener('input',function(){var v=sb.value.trim().toLowerCase(),c=0;items.forEach(function(li){var on=!v||li.getAttribute('data-k').indexOf(v)>-1;li.hidden=!on;if(on)c++;});none.hidden=c>0;});}
+var sl=$('[data-slider]');if(sl){var figs=$$('figure',sl),nav=$('.snav'),cnt=$('.cnt',nav),i=0;var go=function(n){i=(n+figs.length)%figs.length;figs.forEach(function(x,k){x.hidden=k!==i;});cnt.textContent=(i+1)+' / '+figs.length;};
+sl.classList.add('one');nav.hidden=false;go(0);nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b)go(i+Number(b.getAttribute('data-d')));});}
+var sg=$('.seg');if(sg){var bs=$$('button',sg),list=$$('[data-g]',document.getElementById(sg.getAttribute('data-for')));var pick=function(b){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b);});var k=b.getAttribute('data-pick');list.forEach(function(li){li.hidden=li.getAttribute('data-g')!==k;});};
+sg.hidden=false;pick(bs[0]);sg.addEventListener('click',function(e){var b=e.target.closest('button');if(b)pick(b);});}
+var th=$('[data-thumbs]');if(th){var main=$('#heroimg');th.hidden=false;var tb=$$('button',th);var setp=function(b){tb.forEach(function(x){x.setAttribute('aria-pressed',x===b);});var im=$('img',b);main.src=im.getAttribute('data-full');main.alt=im.alt;};
+setp(tb[0]);th.addEventListener('click',function(e){var b=e.target.closest('button');if(b)setp(b);});}
+var ff=$('[data-faqfilter]');if(ff){var box=ff.closest('.ff'),qs=$$('.qa details'),nn=$('[data-none]',box);box.hidden=false;ff.addEventListener('input',function(){var v=ff.value.trim().toLowerCase(),c=0;qs.forEach(function(q){var on=!v||q.textContent.toLowerCase().indexOf(v)>-1;q.hidden=!on;if(on)c++;});nn.hidden=c>0;});}
+})();</script></body></html>
