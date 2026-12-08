@@ -321,5 +321,5 @@ q('.ap').forEach(function(ap){var m=ap.querySelector('.apm'),tel=(document.query
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);
   var el=en.target,m=el.dataset.m.match(/^(\d+)(\.\d)?(.*)$/),end=parseFloat(m[1]+(m[2]||'')),from=end>1900?end-25:0,t0=performance.now();
   (function tick(now){var k=Math.min(1,(now-t0)/900);k=1-Math.pow(1-k,3);var v=from+(end-from)*k;el.textContent=(m[2]?v.toFixed(1):Math.round(v))+m[3];if(k<1)requestAnimationFrame(tick);else el.textContent=el.dataset.m})(t0);});},{threshold:.6});
-  q('.mos .st b,.tst .trust b,.hero3 .rates b').forEach(function(el){var t=el.textContent.trim();if(/^\d/.test(t)&&!el.children.length){el.dataset.m=t;io.observe(el)}});}
+  q('.mos .st b').forEach(function(el){var t=el.textContent.trim();if(/^\d/.test(t)&&!el.children.length){el.dataset.m=t;io.observe(el)}});}
 })();</script></body></html>
