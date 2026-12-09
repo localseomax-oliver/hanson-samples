@@ -126,6 +126,7 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-5-sky .bub li{border:2px solid var(--line);border-radius:24px}.t-5-sky .bub a{display:grid;grid-template-columns:1fr auto;gap:12px;padding:24px;text-decoration:none;color:inherit}
 .t-5-sky .bub p{margin:0;font-size:16px}.t-5-sky .bub .go{color:var(--a);font-size:22px}.t-5-sky .bub li:hover{border-color:var(--a)}
 .t-5-sky section.soft{background:#f1f4f8;border-radius:48px;margin:0 max(12px,calc(50vw - 660px))}
+@media(min-width:1024px){.t-5-sky section.soft{padding-inline:max(24px,calc(max(24px,calc(50vw - 590px)) - max(12px,calc(50vw - 660px))))}}  /* inset band: take its margin off the page padding, so its content is as wide as every other band (Oliver 2026-12-09) */
 .t-5-sky .split .ph,.t-5-sky .faq .fill{border-radius:16px}
 .t-5-sky .steps .n{background:#18d5d7;color:#1f314e;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:18px}
 .t-5-sky .revs.one{grid-template-columns:1fr;max-width:760px;margin-inline:auto}.t-5-sky .revs.one .rev{padding:36px;text-align:center;align-items:center}
@@ -169,7 +170,8 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-11-panel .ih.dark h1 em{color:inherit}.t-8-pop .ih.dark .btn.p{background:#35d0c0;color:#171a21}
 .tp .ih.center{position:relative;overflow:hidden;text-align:center;padding-block:76px}.tp .ih.center .bgp{position:absolute;inset:0}.tp .ih.center .bgp img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .tp .ih.center:before{content:"";position:absolute;inset:0;z-index:1;background:color-mix(in srgb,var(--foot,#1c2430) 82%,transparent)}
-.tp .ih.center .in{position:relative;z-index:2;max-width:840px;margin-inline:auto}.tp .ih.center .lead{margin-inline:auto}.tp .ih.center .btns,.tp .ih.center .rate{justify-content:center}
+.tp .ih.center .in{position:relative;z-index:2;max-width:840px;margin-inline:auto}.tp .ih.center h1 em{margin-inline:auto}
+.t-7-ledger.tp .stats b{font-size:clamp(24px,2.4vw,32px)}.tp .ih.center .lead{margin-inline:auto}.tp .ih.center .btns,.tp .ih.center .rate{justify-content:center}
 .tp .ih.side{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:color-mix(in srgb,var(--tick,var(--a)) 9%,#fff)}
 .tp .ih.side .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}.tp .ih.side .ph img{width:100%;height:100%;object-fit:cover}
 .t-11-panel section.cta{background:var(--foot);color:#f1e4e0;--hc:#fff;--focus:#fff}.t-11-panel .cta a{color:#fff}.t-11-panel .cta .btn.s{color:#fff;border-color:#fff}.t-11-panel .cta .btn.p{color:var(--on)}.tp .panel .intro .btns{margin-top:20px}
