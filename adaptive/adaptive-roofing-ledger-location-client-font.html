@@ -93,14 +93,14 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .sh .go{background:var(--a);color:var(--on);text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:var(--rb);white-space:nowrap}
 .sf{background:var(--foot,#14213a);color:#d5dbe4;font:15px/1.6 var(--body)}.sf .in{max-width:1228px;margin:0 auto;padding:40px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .sf b{color:#fff;display:block;margin-bottom:6px}.sf .tag{grid-column:1/-1;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
-@media(max-width:1023px){.tp .faq .fill{display:none}.tp .split,.tp .faq,.tp .panel,.tp .cta{grid-template-columns:1fr;gap:36px}.tp .split.flip .ph{order:0}.tp .revs{grid-template-columns:1fr}.tp .trust{grid-template-columns:1fr 1fr}.sh nav,.sh .go{display:none}.sh .in{justify-content:space-between}}
+@media(max-width:1023px){.tp .faq .fill{display:none}.tp .split,.tp .faq,.tp .panel,.tp .cta{grid-template-columns:minmax(0,1fr);gap:36px}.tp .split.flip .ph{order:0}.tp .revs{grid-template-columns:minmax(0,1fr)}.tp .trust{grid-template-columns:1fr 1fr}.sh nav,.sh .go{display:none}.sh .in{justify-content:space-between}}
 @media(max-width:767px){.tp{font-size:16px;padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}.tp section{padding:56px 20px}
-.tp .quote{padding:20px}.tp .quote .row{grid-template-columns:1fr;gap:0}.tp .btns .btn{width:100%}
-.tp .facts,.tp .values.ico{grid-template-columns:1fr}.tp .cta .meta{padding:16px;font-size:15px;gap:12px}.tp .cta .meta .ic{width:36px;height:36px}.tp .areas{gap:12px}.tp .area li{padding:10px;font-size:14px}.tp .stats{grid-template-columns:1fr 1fr}.tp .gal{grid-template-columns:1fr 1fr}.tp .gal figure:first-child{grid-column:1/3}
+.tp .quote{padding:20px}.tp .quote .row{grid-template-columns:minmax(0,1fr);gap:0}.tp .btns .btn{width:100%}
+.tp .facts,.tp .values.ico{grid-template-columns:minmax(0,1fr)}.tp .cta .meta{padding:16px;font-size:15px;gap:12px}.tp .cta .meta .ic{width:36px;height:36px}.tp .areas{gap:12px}.tp .area li{padding:10px;font-size:14px}.tp .stats{grid-template-columns:1fr 1fr}.tp .gal{grid-template-columns:1fr 1fr}.tp .gal figure:first-child{grid-column:1/3}
 .tp .tabs button,.tp .seg button{flex:1 1 100%}
 .tp .bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--barbg,var(--a));padding-bottom:env(safe-area-inset-bottom,0px)}
 .tp .bar a{display:flex;align-items:center;justify-content:center;min-height:52px;color:var(--baron,var(--on));text-decoration:none;font:700 15px var(--body);border-left:1px solid rgba(127,127,127,.35)}.tp .bar a:first-child{border-left:0}
-.sf .in{grid-template-columns:1fr;padding-bottom:96px}}
+.sf .in{grid-template-columns:minmax(0,1fr);padding-bottom:96px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tp *{transition:none!important}}
 
 .tp .mq{overflow:hidden;background:var(--mqbg);color:var(--mqink);padding:15px 0}
@@ -141,7 +141,7 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-7-ledger .mq{font-weight:700;font-size:18px}
 .t-7-ledger .split .ph{border-radius:26px}
 .t-7-ledger section.rv{background:#e0e6ed}
-.t-7-ledger .revs.one{grid-template-columns:1fr;max-width:920px}.t-7-ledger .revs.one .rev{background:transparent;border:0;padding:0}
+.t-7-ledger .revs.one{grid-template-columns:minmax(0,1fr);max-width:920px}.t-7-ledger .revs.one .rev{background:transparent;border:0;padding:0}
 .t-7-ledger .revs.one blockquote{font-size:clamp(22px,2.5vw,34px);font-weight:700;letter-spacing:-.025em;line-height:1.25;color:var(--hc);margin:14px 0 0}
 .t-7-ledger .dark .area li{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}.t-7-ledger .dark .area a{color:#fff}.t-7-ledger .dark .tc label{color:#fff}
 .t-7-ledger .tc button,.t-7-ledger .dark .btn.p{background:#f5b301;color:#1b2360;border-color:#f5b301}
@@ -153,7 +153,7 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-7-ledger .cta h2{font-size:clamp(40px,5.4vw,80px)}.t-7-ledger .cta a{color:#fff}
 .t-7-ledger .cta .btn.p{background:#f5b301;color:#1b2360;border-color:#f5b301}.t-7-ledger .cta .btn.s{color:#fff;border-color:#fff}
 .b-7-ledger .sh .go{font-size:13px;letter-spacing:.07em;text-transform:uppercase}
-@media(max-width:1023px){.t-7-ledger .hero,.t-7-ledger .head,.t-7-ledger section.quoteband{grid-template-columns:1fr;gap:28px}.t-7-ledger .head{gap:12px}
+@media(max-width:1023px){.t-7-ledger .hero,.t-7-ledger .head,.t-7-ledger section.quoteband{grid-template-columns:minmax(0,1fr);gap:28px}.t-7-ledger .head{gap:12px}
 .t-7-ledger .idx a{grid-template-columns:36px 1fr auto;gap:6px 14px}.t-7-ledger .idx h3{grid-column:2}.t-7-ledger .idx p{grid-column:2;grid-row:2}.t-7-ledger .idx .go{grid-column:3;grid-row:1/3;width:44px;height:44px}.t-7-ledger .idx .n{grid-row:1}}
 @media(max-width:767px){.t-7-ledger .hero{padding-block:40px 36px}.t-7-ledger .duo figure+figure{margin-top:36px}.t-7-ledger .stats li{padding:18px 14px 0}.t-7-ledger .stats li:nth-child(3){border-left:0;padding-left:0}.t-7-ledger .stats b{font-size:36px}}
 .t-7-ledger .trust>li,.t-7-ledger .facts>li,.t-7-ledger .stats>li{min-width:0}.t-7-ledger .trust b,.t-7-ledger .stats b{white-space:normal;overflow-wrap:anywhere}.t-7-ledger section h2{font-size:clamp(26px,2.8vw,40px)}.t-7-ledger section.cta h2{font-size:clamp(28px,3.4vw,46px)}@media(max-width:767px){.t-7-ledger section h2{font-size:22px}.t-7-ledger section.cta h2{font-size:26px}.t-7-ledger .stats b{font-size:28px}}.t-7-ledger h1{font-size:clamp(34px,4.8vw,64px);letter-spacing:-.03em;font-weight:700}.t-7-ledger h2{letter-spacing:-.02em;font-weight:700;font-size:clamp(28px,3.4vw,48px)}.t-7-ledger .idx h3{letter-spacing:-.02em;font-weight:700}.t-7-ledger .stats b{letter-spacing:-.02em;font-weight:700}.t-7-ledger .revs.one blockquote{letter-spacing:-.01em}.t-7-ledger .cta h2{font-size:clamp(34px,4.6vw,64px)}
@@ -162,7 +162,7 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .tp .stats.lg b{font-size:clamp(26px,2.6vw,36px);white-space:normal;overflow-wrap:normal;word-break:keep-all}@media(max-width:767px){.tp .stats.lg b{font-size:22px}}
 .tp.tp section.quoteband{align-items:stretch}.tp .qph{border-radius:16px;overflow:hidden;position:relative;min-height:320px}.tp .qph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tp .stats{grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}
-.tp .areas.stack{grid-template-columns:1fr;max-width:none}.tp .areas.stack .area.ct{display:flex;flex-wrap:wrap;gap:8px}
+.tp .areas.stack{grid-template-columns:minmax(0,1fr);max-width:none}.tp .areas.stack .area.ct{display:flex;flex-wrap:wrap;gap:8px}
 .tp .areas.stack .area:not(.ct){grid-template-columns:1fr 1fr}
 .tp .area.tw span{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:var(--rb);border:1.5px solid var(--a);font-weight:700}
 .sh.dl{--shbg:#1b2360;--shink:#fff}.sh.dl .tel,.sh.dl nav a{color:#fff}.sh .tel{text-decoration:none}
@@ -182,7 +182,7 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:clamp(19px,2.6vw,38px)}
 @media(max-width:359px){.t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:16.5px}.tp.tp.tp .ih.side h1{font-size:18px}}
 @media(max-width:480px){.t-8-pop.tp[data-template^=service] h1 em,.t-8-pop.tp[data-template^=location] h1 em{font-size:.7em}}
-.tp .feat.one{grid-template-columns:1fr;gap:18px;margin-top:22px}.tp .feat.one li{border:0;padding:0;background:none}
+.tp .feat.one{grid-template-columns:minmax(0,1fr);gap:18px;margin-top:22px}.tp .feat.one li{border:0;padding:0;background:none}
 .tp .split.st{align-items:stretch}.tp .split>.ph{width:100%}/* a tall text column must not push a 4:3 photo wider than its column (second-client test, 2026-12-10) */
 .tp .split.st .ph{aspect-ratio:auto;min-height:320px;position:relative}.tp .split.st .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tp .rate{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:0 0 16px}.tp .rate a{font-weight:700}.tp .hrs{font-size:15px;margin:14px 0 0}
@@ -203,8 +203,8 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .tp .ih.side{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:color-mix(in srgb,var(--tick,var(--a)) 9%,#fff)}
 .tp .ih.side .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}.tp .ih.side .ph img{width:100%;height:100%;object-fit:cover}
 .t-11-panel section.cta{background:var(--foot);color:#f1e4e0;--hc:#fff;--focus:#fff}.t-11-panel .cta a{color:#fff}.t-11-panel .cta .btn.s{color:#fff;border-color:#fff}.t-11-panel .cta .btn.p{color:var(--on)}.tp .panel .intro .btns{margin-top:20px}
-@media(max-width:1023px){.tp .ih.form,.tp .ih.side{grid-template-columns:1fr;gap:32px}.tp section.ih{padding-block:44px}.tp .split.st .ph{aspect-ratio:4/3;min-height:0}.tp .feat{grid-template-columns:1fr 1fr}.tp .feat.one{grid-template-columns:1fr}.tp .qsec{grid-template-columns:1fr;gap:28px}.tp .fillcol .fill{display:none}}
-@media(max-width:767px){.tp .feat{grid-template-columns:1fr}.tp .feat li{padding:18px}}
+@media(max-width:1023px){.tp .ih.form,.tp .ih.side{grid-template-columns:minmax(0,1fr);gap:32px}.tp section.ih{padding-block:44px}.tp .split.st .ph{aspect-ratio:4/3;min-height:0}.tp .feat{grid-template-columns:1fr 1fr}.tp .feat.one{grid-template-columns:minmax(0,1fr)}.tp .qsec{grid-template-columns:minmax(0,1fr);gap:28px}.tp .fillcol .fill{display:none}}
+@media(max-width:767px){.tp .feat{grid-template-columns:minmax(0,1fr)}.tp .feat li{padding:18px}}
 .tp section.join{padding-top:0}@media(min-width:768px){.tp section.join{margin-top:-28px}}.tp[data-template^=service] .panel,.tp[data-template^=location] .panel{grid-template-rows:none;align-items:center}</style></head><body class="b-7-ledger"><div class="note">Ledger layout, location page, in Adaptive Roofing's font and Adaptive Roofing's colours. Not live. Words from Adaptive Roofing's live Kent page. Facts and photos from its client file.</div><header class="sh"><div class="in"><img src="img/logo.png" alt="Adaptive Roofing logo" width="135" height="56"><nav aria-label="Main"><a href="https://adaptiveroofingwa.com/">Home</a><a href="#services">Services</a><a href="https://adaptiveroofingwa.com/about/">About</a><a href="https://adaptiveroofingwa.com/education/">FAQs</a><a href="https://adaptiveroofingwa.com/contact/">Contact</a></nav><a class="tel" href="tel:425-947-1090">(425) 947-1090</a><a class="go" href="#quote">Get Estimate</a></div></header><main><div class="tp t-7-ledger" data-template="location@7-ledger">
 <section class="ih center dark"><div class="bgp"><img src="img/aerial-trees.jpg" srcset="img/aerial-trees-480.jpg 480w, img/aerial-trees.jpg 2133w" sizes="100vw" alt="Completed grey shingle roof on a single story home surrounded by trees" width="2133" height="1600" style="object-position:50% 50%" fetchpriority="high"></div><div class="in"><p class="crumb"><a href="https://adaptiveroofingwa.com/">Home</a> / Areas we serve / Kent</p><h1>Roofing Contractor <em>Serving Kent, WA</em></h1><div class="rate"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><a href="https://www.google.com/maps/search/?api=1&query=Adaptive+Roofing&query_place_id=ChIJBSBf3Cs30IYRfkaBqm2oDt4">4.7 from 41 Google reviews</a></div><p class="lead">Family owned roofing based in Renton, a short drive north of Kent. Same crews, same project managers, same standard of work. No salespeople.</p><div class="btns"><a class="btn p" href="#quote">Get a Free Quote</a><a class="btn s" href="tel:425-947-1090">Call (425) 947-1090</a></div><p class="hrs">Mon to Sat, 8 AM to 6 PM. The roof inspection is free.</p></div></section>
 <section class="strip"><ul class="stats" style="--n:4"><li><b><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></i>4.7 ★</b><span>41 Google reviews</span></li><li><b><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></i>Malarkey</b><span>Certified contractor</span></li><li><b><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 1.8 3-.1.9 2.9 2.4 1.7-1 2.8 1 2.8-2.4 1.7-.9 2.9-3-.1L12 22l-2.4-1.8-3 .1-.9-2.9-2.4-1.7 1-2.8-1-2.8 2.4-1.7.9-2.9 3 .1z"/><path d="m9 12 2 2 4-4"/></svg></i>BBB</b><span>Accredited business</span></li><li><b><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i>Signed</b><span>Owner's warranty</span></li></ul></section>

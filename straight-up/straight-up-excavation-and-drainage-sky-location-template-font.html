@@ -93,14 +93,14 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .sh .go{background:var(--a);color:var(--on);text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:var(--rb);white-space:nowrap}
 .sf{background:var(--foot,#14213a);color:#d5dbe4;font:15px/1.6 var(--body)}.sf .in{max-width:1228px;margin:0 auto;padding:40px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .sf b{color:#fff;display:block;margin-bottom:6px}.sf .tag{grid-column:1/-1;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
-@media(max-width:1023px){.tp .faq .fill{display:none}.tp .split,.tp .faq,.tp .panel,.tp .cta{grid-template-columns:1fr;gap:36px}.tp .split.flip .ph{order:0}.tp .revs{grid-template-columns:1fr}.tp .trust{grid-template-columns:1fr 1fr}.sh nav,.sh .go{display:none}.sh .in{justify-content:space-between}}
+@media(max-width:1023px){.tp .faq .fill{display:none}.tp .split,.tp .faq,.tp .panel,.tp .cta{grid-template-columns:minmax(0,1fr);gap:36px}.tp .split.flip .ph{order:0}.tp .revs{grid-template-columns:minmax(0,1fr)}.tp .trust{grid-template-columns:1fr 1fr}.sh nav,.sh .go{display:none}.sh .in{justify-content:space-between}}
 @media(max-width:767px){.tp{font-size:16px;padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}.tp section{padding:56px 20px}
-.tp .quote{padding:20px}.tp .quote .row{grid-template-columns:1fr;gap:0}.tp .btns .btn{width:100%}
-.tp .facts,.tp .values.ico{grid-template-columns:1fr}.tp .cta .meta{padding:16px;font-size:15px;gap:12px}.tp .cta .meta .ic{width:36px;height:36px}.tp .areas{gap:12px}.tp .area li{padding:10px;font-size:14px}.tp .stats{grid-template-columns:1fr 1fr}.tp .gal{grid-template-columns:1fr 1fr}.tp .gal figure:first-child{grid-column:1/3}
+.tp .quote{padding:20px}.tp .quote .row{grid-template-columns:minmax(0,1fr);gap:0}.tp .btns .btn{width:100%}
+.tp .facts,.tp .values.ico{grid-template-columns:minmax(0,1fr)}.tp .cta .meta{padding:16px;font-size:15px;gap:12px}.tp .cta .meta .ic{width:36px;height:36px}.tp .areas{gap:12px}.tp .area li{padding:10px;font-size:14px}.tp .stats{grid-template-columns:1fr 1fr}.tp .gal{grid-template-columns:1fr 1fr}.tp .gal figure:first-child{grid-column:1/3}
 .tp .tabs button,.tp .seg button{flex:1 1 100%}
 .tp .bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--barbg,var(--a));padding-bottom:env(safe-area-inset-bottom,0px)}
 .tp .bar a{display:flex;align-items:center;justify-content:center;min-height:52px;color:var(--baron,var(--on));text-decoration:none;font:700 15px var(--body);border-left:1px solid rgba(127,127,127,.35)}.tp .bar a:first-child{border-left:0}
-.sf .in{grid-template-columns:1fr;padding-bottom:96px}}
+.sf .in{grid-template-columns:minmax(0,1fr);padding-bottom:96px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tp *{transition:none!important}}
 
 .b-5-sky{--bg:#fff}
@@ -129,17 +129,17 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 @media(min-width:1024px){.t-5-sky section.soft{padding-inline:max(24px,calc(max(24px,calc(50vw - 590px)) - max(12px,calc(50vw - 660px))))}}  /* inset band: take its margin off the page padding, so its content is as wide as every other band (Oliver 2026-12-09) */
 .t-5-sky .split .ph,.t-5-sky .faq .fill{border-radius:16px}
 .t-5-sky .steps .n{background:#df1f26;color:#231f20;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:18px}
-.t-5-sky .revs.one{grid-template-columns:1fr;max-width:760px;margin-inline:auto}.t-5-sky .revs.one .rev{padding:36px;text-align:center;align-items:center}
+.t-5-sky .revs.one{grid-template-columns:minmax(0,1fr);max-width:760px;margin-inline:auto}.t-5-sky .revs.one .rev{padding:36px;text-align:center;align-items:center}
 .t-5-sky .revs.one blockquote{font-size:21px}.t-5-sky .snav{justify-content:center}.t-5-sky .rv .head,.t-5-sky .rv .btns{text-align:center;margin-inline:auto;justify-content:center}
 .t-5-sky .stats li{position:relative;background:#fff;border-radius:20px;padding:22px 20px 22px 92px;text-align:left;display:flex;flex-direction:column;justify-content:center;min-height:98px}.t-5-sky .stats b{color:var(--a);font-weight:800;font-size:38px}.t-5-sky .stats b .ic{position:absolute;left:22px;top:50%;margin:-27px 0 0}.t-5-sky .stats span{font-size:15px;line-height:1.3}
-@media(max-width:1023px){.t-5-sky .stats{grid-template-columns:1fr 1fr}}@media(max-width:767px){.t-5-sky .stats{grid-template-columns:1fr;gap:12px}}
+@media(max-width:1023px){.t-5-sky .stats{grid-template-columns:1fr 1fr}}@media(max-width:767px){.t-5-sky .stats{grid-template-columns:minmax(0,1fr);gap:12px}}
 .t-5-sky .gal figure{border-radius:16px}
 .t-5-sky section.quoteband{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .t-5-sky .quote{border:2px solid var(--line);box-shadow:0 18px 50px rgba(18,33,63,.08)}
 .t-5-sky details{border:2px solid var(--line)!important;border-radius:18px;margin-bottom:10px;padding:0 22px}.t-5-sky details div{padding-right:0}
 .t-5-sky section.cta{background:#df1f26;color:#eef2f8;--hc:#fff;--focus:#fff;border-radius:48px 48px 0 0}
 .t-5-sky .cta .btn.p{background:#df1f26;color:#231f20;border-color:#df1f26}.t-5-sky .cta .btn.s{color:#fff;border-color:#fff}
-@media(max-width:1023px){.t-5-sky .hero,.t-5-sky section.quoteband{grid-template-columns:1fr;gap:32px}.t-5-sky .bub{grid-template-columns:1fr}}
+@media(max-width:1023px){.t-5-sky .hero,.t-5-sky section.quoteband{grid-template-columns:minmax(0,1fr);gap:32px}.t-5-sky .bub{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:767px){.t-5-sky .hero{border-radius:0 0 28px 28px}.t-5-sky .art .big{border-radius:14px}.t-5-sky .art .sm{right:0;border-width:6px}.t-5-sky .art .chip{font-size:13px;padding:8px 14px;left:12px;top:12px}.t-5-sky section.soft{border-radius:28px;margin-inline:8px;padding-inline:14px}.t-5-sky section.cta{border-radius:28px 28px 0 0}.t-5-sky .trust{grid-template-columns:1fr 1fr;gap:10px}}
 @media(max-width:767px){.t-5-sky h2{font-size:24px}}
 .t-5-sky .hero{background:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.6px) 0 0/22px 22px,radial-gradient(circle at 88% 12%,rgba(223,31,38,.22),transparent 42%),linear-gradient(135deg,#df1f26 0%,#811f23 55%,#231f20 100%)}
@@ -157,20 +157,20 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-5-sky .stats li{background:none;border-radius:0;padding:4px 24px;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center}.t-5-sky .stats li+li{border-left:1px solid #e3ded7}
 .t-5-sky .stats b{font-size:44px;line-height:1;letter-spacing:-.02em}.t-5-sky .stats b .ic{display:none}.t-5-sky .stats span{margin-top:10px;font-size:15px;line-height:1.35;color:#46505f;max-width:24ch}
 @media(max-width:1023px){.t-5-sky .stats{grid-template-columns:1fr 1fr;padding:0}.t-5-sky .stats li{padding:24px 12px}.t-5-sky .stats li+li{border-left:0}.t-5-sky .stats li:nth-child(even){border-left:1px solid #e3ded7}.t-5-sky .stats li:nth-child(n+3){border-top:1px solid #e3ded7}}@media(max-width:767px){.t-5-sky .stats b{font-size:36px}}
-.t-5-sky .areas{max-width:none}.t-5-sky .area.tw{grid-template-columns:1fr}.t-5-sky .area.tw a{min-height:43px}
+.t-5-sky .areas{max-width:none}.t-5-sky .area.tw{grid-template-columns:minmax(0,1fr)}.t-5-sky .area.tw a{min-height:43px}
 .t-5-sky .area.tw li{padding:0;border:0;background:none}.t-5-sky .area.tw a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:var(--rb);background:#df1f26;color:#fff;font-weight:700;text-decoration:none}.t-5-sky .area.tw a:hover{background:#231f20}
 .t-5-sky .area.ct li{background:#fff}
 @media(min-width:1024px){.t-5-sky section.soft{padding-inline:calc(max(24px,calc(50vw - 590px)) - max(12px,calc(50vw - 660px)))}}
 .t-5-sky .trust li>span{min-width:0}
 @media(max-width:767px){.t-5-sky .trust li{gap:10px;padding:14px 12px;min-width:0}.t-5-sky .trust .ti{width:36px;height:36px}.t-5-sky .trust .ti svg{width:18px;height:18px}.t-5-sky .trust b{font-size:19px}}
-@media(max-width:1023px){.t-5-sky .panel{grid-template-columns:1fr;grid-template-rows:none}.t-5-sky .panel .tph{grid-row:auto;min-height:260px}.t-5-sky .split.flip .ph.tall{min-height:320px}}
+@media(max-width:1023px){.t-5-sky .panel{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.t-5-sky .panel .tph{grid-row:auto;min-height:260px}.t-5-sky .split.flip .ph.tall{min-height:320px}}
 
 @media(max-width:400px){.t-5-sky .trust .ti{display:none}}
 .tp .hero h1.lg{font-size:clamp(28px,3.5vw,48px)}@media(max-width:767px){.tp .hero h1.lg{font-size:24px}}
 .tp .stats.lg b{font-size:clamp(26px,2.6vw,36px);white-space:normal;overflow-wrap:normal;word-break:keep-all}@media(max-width:767px){.tp .stats.lg b{font-size:22px}}
 .tp.tp section.quoteband{align-items:stretch}.tp .qph{border-radius:16px;overflow:hidden;position:relative;min-height:320px}.tp .qph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tp .stats{grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}
-.tp .areas.stack{grid-template-columns:1fr;max-width:none}.tp .areas.stack .area.ct{display:flex;flex-wrap:wrap;gap:8px}
+.tp .areas.stack{grid-template-columns:minmax(0,1fr);max-width:none}.tp .areas.stack .area.ct{display:flex;flex-wrap:wrap;gap:8px}
 .tp .areas.stack .area:not(.ct){grid-template-columns:1fr 1fr}
 .tp .area.tw span{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:var(--rb);border:1.5px solid var(--a);font-weight:700}
 .sh.dl{--shbg:#231f20;--shink:#fff}.sh.dl .tel,.sh.dl nav a{color:#fff}.sh .tel{text-decoration:none}
@@ -190,8 +190,8 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:clamp(19px,2.6vw,38px)}
 @media(max-width:359px){.t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:16.5px}.tp.tp.tp .ih.side h1{font-size:18px}}
 @media(max-width:480px){.t-8-pop.tp[data-template^=service] h1 em,.t-8-pop.tp[data-template^=location] h1 em{font-size:.7em}}
-.tp .feat.one{grid-template-columns:1fr;gap:18px;margin-top:22px}.tp .feat.one li{border:0;padding:0;background:none}
-.tp .split.st{align-items:stretch}.tp .split>.ph{width:100%}/* a tall text column must not push a 4:3 photo wider than its column (Adaptive Roofing test, 2026-12-10) */
+.tp .feat.one{grid-template-columns:minmax(0,1fr);gap:18px;margin-top:22px}.tp .feat.one li{border:0;padding:0;background:none}
+.tp .split.st{align-items:stretch}.tp .split>.ph{width:100%}/* a tall text column must not push a 4:3 photo wider than its column (second-client test, 2026-12-10) */
 .tp .split.st .ph{aspect-ratio:auto;min-height:320px;position:relative}.tp .split.st .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tp .rate{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:0 0 16px}.tp .rate a{font-weight:700}.tp .hrs{font-size:15px;margin:14px 0 0}
 .tp section.ih{padding-block:60px}.tp .ih .lead{font-size:18px;max-width:58ch}.tp .ih h1{margin-bottom:14px}
@@ -211,8 +211,8 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .tp .ih.side{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:color-mix(in srgb,var(--tick,var(--a)) 9%,#fff)}
 .tp .ih.side .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}.tp .ih.side .ph img{width:100%;height:100%;object-fit:cover}
 .t-11-panel section.cta{background:var(--foot);color:#f1e4e0;--hc:#fff;--focus:#fff}.t-11-panel .cta a{color:#fff}.t-11-panel .cta .btn.s{color:#fff;border-color:#fff}.t-11-panel .cta .btn.p{color:var(--on)}.tp .panel .intro .btns{margin-top:20px}
-@media(max-width:1023px){.tp .ih.form,.tp .ih.side{grid-template-columns:1fr;gap:32px}.tp section.ih{padding-block:44px}.tp .split.st .ph{aspect-ratio:4/3;min-height:0}.tp .feat{grid-template-columns:1fr 1fr}.tp .feat.one{grid-template-columns:1fr}.tp .qsec{grid-template-columns:1fr;gap:28px}.tp .fillcol .fill{display:none}}
-@media(max-width:767px){.tp .feat{grid-template-columns:1fr}.tp .feat li{padding:18px}}
+@media(max-width:1023px){.tp .ih.form,.tp .ih.side{grid-template-columns:minmax(0,1fr);gap:32px}.tp section.ih{padding-block:44px}.tp .split.st .ph{aspect-ratio:4/3;min-height:0}.tp .feat{grid-template-columns:1fr 1fr}.tp .feat.one{grid-template-columns:minmax(0,1fr)}.tp .qsec{grid-template-columns:minmax(0,1fr);gap:28px}.tp .fillcol .fill{display:none}}
+@media(max-width:767px){.tp .feat{grid-template-columns:minmax(0,1fr)}.tp .feat li{padding:18px}}
 .tp section.join{padding-top:0}@media(min-width:768px){.tp section.join{margin-top:-28px}}.tp[data-template^=service] .panel,.tp[data-template^=location] .panel{grid-template-rows:none;align-items:center}</style></head><body class="b-5-sky"><div class="note">Sky layout, location page, in the template's font (Nunito Sans) and Straight Up's colours. Not live. Words from Straight Up Excavation and Drainage's live Serving Kitsap County, WA page. Facts and photos from its client file.</div><header class="sh"><div class="in"><img src="img/logo.png" alt="Straight Up Excavation and Drainage logo" width="132" height="44"><nav aria-label="Main"><a href="https://www.straightupexcavationanddrainage.com/">Home</a><a href="#services">Services</a><a href="https://www.straightupexcavationanddrainage.com/about">About</a><a href="https://www.straightupexcavationanddrainage.com/contact-us">Contact</a></nav><a class="tel" href="tel:360-337-9051">(360) 337-9051</a><a class="go" href="#quote">Free Estimate</a></div></header><main><div class="tp t-5-sky" data-template="location@5-sky">
 <section class="ih center dark"><div class="bgp"><img src="img/cushman-3.jpg" srcset="img/cushman-3-480.jpg 480w, img/cushman-3.jpg 1920w" sizes="100vw" alt="Cleared building lot with stumps piled at the edge of the trees" width="1920" height="1440" style="object-position:50% 60%" fetchpriority="high"></div><div class="in"><p class="crumb"><a href="https://www.straightupexcavationanddrainage.com/">Home</a> / Areas we serve / Kitsap County</p><h1>Excavation Contractor <em>in Kitsap County, WA</em></h1><div class="rate"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><a href="https://www.google.com/maps/search/?api=1&query=Straight+Up+Excavation+and+Drainage&query_place_id=ChIJzSQ3iKjLKqARef6pGLBJlZU">5.0 from 40 Google reviews</a></div><p class="lead">Excavation, land clearing, drainage, grading and site prep from Bremerton to Bainbridge Island, by a family-owned crew based in Port Orchard.</p><div class="btns"><a class="btn p" href="#quote">Get a Free Estimate</a><a class="btn s" href="tel:360-337-9051">Call (360) 337-9051</a></div><p class="hrs">Open 24 hours. Estimates are free.</p></div></section>
 <section class="strip"><ul class="trust"><li><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></i><span><b>5.0 ★</b>40 Google reviews</span></li><li><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></i><span><b>Port Orchard</b>Family owned</span></li><li><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i><span><b>Licensed</b>And insured</span></li><li><i class="ti" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></i><span><b>Guarantee</b>Satisfaction</span></li></ul></section>
