@@ -88,7 +88,7 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .note{background:#fff7d6;color:#4a3b00;font:600 14px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center;border-bottom:1px solid #e9d98a}.note a{color:#4a3b00}
 .sh{background:var(--shbg,#fff);border-bottom:1px solid var(--line)}
 .sh .in{max-width:1228px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px;font:600 16px var(--body)}
-.sh img{height:52px;width:auto;border-radius:6px}.sh nav{display:flex;gap:24px;margin-left:auto}.sh nav a{color:var(--shink,var(--hc));text-decoration:none}
+.sh img{height:52px;width:auto;border-radius:6px;max-width:44vw;object-fit:contain;object-position:left center}.sh nav{display:flex;gap:24px;margin-left:auto}.sh nav a{color:var(--shink,var(--hc));text-decoration:none}
 .sh .tel{font-weight:700;color:var(--shink,var(--hc));white-space:nowrap}
 .sh .go{background:var(--a);color:var(--on);text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:var(--rb);white-space:nowrap}
 .sf{background:var(--foot,#14213a);color:#d5dbe4;font:15px/1.6 var(--body)}.sf .in{max-width:1228px;margin:0 auto;padding:40px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
@@ -161,6 +161,7 @@ body{margin:0;background:var(--bg,#fff);overflow-x:clip}
 .t-house-dusk .pf-cg{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:72px;align-items:center}
 .t-house-dusk .pf-cg .l>p{font-size:18px}.t-house-dusk .pf-cg .quote{box-shadow:0 24px 60px -30px rgba(15,25,40,.4);border:0}
 .t-house-dusk .meta2{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}.t-house-dusk .meta2 li{display:flex;gap:14px;align-items:flex-start}
+.t-house-dusk .meta2 li>span{min-width:0;overflow-wrap:anywhere}.t-house-dusk .pf-cg>*{min-width:0}/* a long email or address wraps instead of widening the page on a phone (2026-12-10) */
 
 /* ---------- DUSK ---------- */
 .t-house-dusk .dk-hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;padding-top:140px;padding-bottom:84px;color:#fff;--hc:#fff;--link:#fff;--focus:#fff}
