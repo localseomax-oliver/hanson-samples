@@ -1,0 +1,249 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Dr. Erskine Service Page: Sky, the template's font (Nunito Sans)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg,#fff);overflow-x:clip}
+.tp{color:var(--ink);font:17px/1.6 var(--body);background:var(--bg)}
+.tp *{box-sizing:border-box}.tp [hidden]{display:none!important}
+.tp img{display:block;width:100%;height:100%;object-fit:cover}
+.tp a{color:var(--link)}
+.tp section{padding:92px max(24px,calc(50vw - 590px))}
+.tp h1,.tp h2,.tp h3{font-family:var(--head);color:var(--hc);line-height:1.15;margin:0 0 16px;text-wrap:balance}
+.tp h3{font-size:20px;margin-bottom:6px}
+.tp p{margin:0 0 16px;text-wrap:pretty}
+.tp .head{max-width:680px;margin-bottom:40px}.tp .head p{font-size:19px}
+.tp .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.tp .btns.c{justify-content:center}
+.tp .head.rvc{display:block;max-width:760px;margin-inline:auto;text-align:center}.tp .head.rvc h2{margin:0 0 10px}.tp .head.rvc p{margin:0 auto}
+.tp .revs[data-slider]{margin-inline:auto;text-align:center}.tp .revs[data-slider] .rev{align-items:center}.tp .revs[data-slider]~.snav{justify-content:center}
+.tp .ic{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:color-mix(in srgb,var(--tick,var(--a)) 16%,transparent);color:var(--tick,var(--a))}
+.tp .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tp .ico{gap:12px}.tp .ico li{display:flex;gap:14px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:var(--ri);font-weight:600;line-height:1.35}.tp .ico li:before{display:none}
+.tp .values.ico{grid-template-columns:1fr 1fr}
+.tp .stats b{white-space:nowrap}.tp .stats .ic,.tp .tiles2 .ic{display:inline-grid;width:54px;height:54px;border-radius:50%;background:color-mix(in srgb,currentColor 15%,transparent);color:inherit;margin:0 0 12px;line-height:0}.tp .stats b .ic,.tp .tiles2 b .ic{display:grid}.tp .stats{text-wrap:balance}.tp .stats .ic svg,.tp .tiles2 .ic svg{width:27px;height:27px;stroke-width:1.7}
+.tp .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:var(--rb);border:2px solid var(--a);font:700 16px var(--body);text-decoration:none;white-space:nowrap}
+.tp .btn.p{background:var(--a);color:var(--on)}.tp .btn.s{background:transparent;color:var(--a)}
+.tp .btn:hover{filter:brightness(.92)}
+.tp :is(a,button,summary,figure,input,select,textarea):focus-visible{outline:3px solid var(--focus,var(--a));outline-offset:3px}
+.tp .stars{color:var(--star,var(--a));letter-spacing:2px}
+.tp .trust{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tp .trust li{font-size:15px}.tp .trust b{display:block;font-family:var(--head);font-size:23px;color:var(--hc);line-height:1.25}
+.tp .quote{background:var(--card,#fff);color:var(--cink,var(--ink));border:1px solid var(--line);border-radius:var(--r);padding:26px 28px}
+.tp .quote h2{font-size:23px;margin-bottom:4px;color:var(--chc,var(--hc))}.tp .quote .fh{font-size:16px}
+.tp .quote .ql{font-weight:700;margin:0 0 12px}
+.tp .opts{display:grid;gap:8px}.tp .opts button{text-align:left;display:flex;justify-content:space-between;align-items:center;min-height:52px}.tp .opts button:after{content:"\2192"}
+.tp .opts button,.tp .tabs button,.tp .seg button,.tp .snav button{min-height:46px;padding:0 16px;border-radius:var(--rb);border:1.5px solid var(--a);background:transparent;color:var(--a);font:600 16px var(--body);cursor:pointer}
+.tp .opts button:hover{background:var(--a);color:var(--on)}
+.tp .quote label,.tp .tc label,.tp .ff label,.tp .find label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+.tp .quote .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tp .quote .f{margin-bottom:14px;min-width:0}
+.tp :is(.quote,.tc,.ff,.find) :is(input,select,textarea){width:100%;min-height:48px;border:1px solid var(--field,#b9bec7);border-radius:var(--ri);padding:11px 14px;font:16px var(--body);color:#1c1c1c;background:#fff}
+.tp .quote textarea{min-height:76px;resize:vertical}
+.tp .quote button[type=submit],.tp .tc button{min-height:50px;padding:0 24px;border-radius:var(--rb);border:0;background:var(--a);color:var(--on);font:700 16px var(--body);cursor:pointer}
+.tp .quote button[type=submit]{width:100%}
+.tp .quote .sm{font-size:14px;margin:12px 0 0;opacity:.8}.tp .quote .done{margin:12px 0 0;font-weight:700}
+.tp .qback{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px;font-size:15px}
+.tp .qback button{all:unset;cursor:pointer;font-weight:700;padding:12px 0;text-decoration:underline}
+.tp .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.tp .split .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}
+.tp .split.flip .ph{order:2}.tp .split .ph.tall{aspect-ratio:4/5;max-width:460px;width:100%;justify-self:center}
+.tp .facts,.tp .values{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px 28px}.tp .facts{grid-template-columns:1fr 1fr}
+.tp .facts li,.tp .values li{position:relative;padding-left:28px;font-size:16px}
+.tp .facts li:before,.tp .values li:before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:2.5px solid var(--tick,var(--a));border-bottom:2.5px solid var(--tick,var(--a));transform:rotate(-45deg) translateY(-4px)}
+.tp .after{margin-top:20px}
+.tp .stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tp .stats b{display:block;font-family:var(--head);font-size:34px;line-height:1.1;color:var(--hc)}.tp .stats span{font-size:15px}
+.tp .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tp .rev{margin:0;background:var(--card,#fff);color:var(--cink,var(--ink));border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.tp .rev blockquote{margin:10px 0 0;font-size:16px}.tp .rev figcaption{margin-top:auto;padding-top:16px;font-weight:700;font-size:15px}
+.tp .rev figcaption span{display:block;font-weight:400;opacity:.75}
+.tp .snav{display:flex;align-items:center;gap:14px;margin-top:20px}
+.tp .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tp .gal figure{margin:0;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}.tp .gal.zoom figure{cursor:zoom-in}
+.tp dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1000px)}.tp dialog.lb::backdrop{background:rgba(10,14,22,.9)}
+.tp dialog.lb img{height:auto;max-height:82vh;object-fit:contain;border-radius:6px}
+.tp dialog.lb button{display:block;margin:12px auto 0;min-height:46px;padding:0 24px;border-radius:var(--rb);border:2px solid #fff;background:transparent;color:#fff;font:700 16px var(--body);cursor:pointer}
+.tp .areas{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px;max-width:520px}.tp .areas h3{font-size:16px;margin:0 0 10px}
+.tp .area{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tp .area li{background:var(--card,#fff);color:var(--cink,var(--ink));border:1px solid var(--line);border-radius:var(--rb);padding:10px 16px;font-size:15px}.tp .area a{font-weight:700}
+.tp .tc{margin-top:26px;max-width:440px}.tp .tc .tcr{display:flex;gap:8px}.tp .tc input{flex:1;min-width:0}.tp .tc p{margin:12px 0 0;font-size:16px}.tp .tc p a{font-weight:700}
+.tp .faq{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:stretch}.tp .faq>div:first-child{display:flex;flex-direction:column}
+.tp .faq .fill{flex:1;min-height:200px;margin-top:28px;border-radius:var(--r);overflow:hidden;position:relative}.tp .faq .fill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp .qcol{display:flex;flex-direction:column;gap:20px;align-self:stretch;min-width:0}.tp .qcol .proof{flex:1;display:flex;flex-direction:column;justify-content:center;gap:8px;border-radius:var(--r);padding:24px 28px;background:color-mix(in srgb,var(--tick,var(--a)) 12%,transparent)}
+.tp .qcol .proof b{font-size:18px}.tp .qcol .proof p{margin:0;font-size:17px}.tp .qcol .meta{list-style:none;margin:0;padding:22px 28px;display:grid;gap:14px;border:1px solid var(--line);border-radius:var(--r);font-size:16px}.tp .qcol .meta li{display:flex;gap:14px;align-items:center;overflow-wrap:anywhere}
+.tp .faq .cap{font-size:18px}.tp .faq .cap a{font-weight:700;white-space:nowrap}.tp .ff{margin-top:20px;max-width:340px}.tp .ff p{margin:10px 0 0;font-size:15px}
+.tp details{border-bottom:1px solid var(--line)}.tp details:first-child{border-top:1px solid var(--line)}
+.tp summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:19px 0;font:700 18px var(--head);color:var(--hc)}
+.tp summary::-webkit-details-marker{display:none}.tp summary:after{content:"+";font:400 26px/1 var(--body);color:var(--a)}
+.tp details[open] summary:after{content:"\2212"}.tp details div{padding:0 40px 18px 0}.tp details p{margin:0}
+.tp .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.tp .tabs button[aria-selected=true],.tp .seg button[aria-pressed=true]{background:var(--a);color:var(--on)}
+.tp .panel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.tp .panel + .panel{margin-top:56px;padding-top:56px;border-top:1px solid var(--line)}.tp .tabbed .panel + .panel{margin-top:0;padding-top:0;border-top:0}
+.tp .panel .intro p{font-size:19px}
+.tp .steps{list-style:none;margin:0;padding:0}.tp .steps li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:20px 0;border-top:1px solid var(--line)}
+.tp .steps li:first-child{border-top:0;padding-top:0}.tp .steps .n{font:700 24px/1.1 var(--head);color:var(--a);min-width:28px}.tp .steps p{margin:0;font-size:16px}
+.tp .svc{list-style:none;margin:0;padding:0}
+.tp .svc a{text-decoration:none;color:inherit;display:grid;grid-template-columns:auto 1fr auto;gap:8px 14px;align-items:start}
+.tp .svc p{margin:0;font-size:16px}.tp .svc .go{color:var(--a);font-size:22px;line-height:1.2}
+.tp .cta{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center}.tp .cta p{font-size:19px;max-width:52ch}
+.tp .cta .meta{list-style:none;font-size:17px;margin:0;padding:26px 28px;display:grid;gap:16px;align-self:stretch;align-content:space-between;border:1px solid rgba(127,127,127,.4);border-radius:var(--r)}.tp .cta .meta li{display:flex;gap:14px;align-items:center;overflow-wrap:anywhere}.tp .cta .ic{color:inherit;background:rgba(127,127,127,.24)}
+.tp .bar{display:none}
+.note{background:#fff7d6;color:#4a3b00;font:600 14px/1.45 Arial,sans-serif;padding:10px 16px;text-align:center;border-bottom:1px solid #e9d98a}.note a{color:#4a3b00}
+.sh{background:var(--shbg,#fff);border-bottom:1px solid var(--line)}
+.sh .in{max-width:1228px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px;font:600 16px var(--body)}
+.sh img{height:52px;width:auto;border-radius:6px;max-width:44vw;object-fit:contain;object-position:left center}.sh nav{display:flex;gap:24px;margin-left:auto}.sh nav a{color:var(--shink,var(--hc));text-decoration:none}
+.sh .tel{font-weight:700;color:var(--shink,var(--hc));white-space:nowrap}
+.sh .go{background:var(--a);color:var(--on);text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:var(--rb);white-space:nowrap}
+.sf{background:var(--foot,#14213a);color:#d5dbe4;font:15px/1.6 var(--body)}.sf .in{max-width:1228px;margin:0 auto;padding:40px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sf b{color:#fff;display:block;margin-bottom:6px}.sf .tag{grid-column:1/-1;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+@media(max-width:1023px){.tp .faq .fill{display:none}.tp .split,.tp .faq,.tp .panel,.tp .cta{grid-template-columns:minmax(0,1fr);gap:36px}.tp .split.flip .ph{order:0}.tp .revs{grid-template-columns:minmax(0,1fr)}.tp .trust{grid-template-columns:1fr 1fr}.sh nav,.sh .go{display:none}.sh .in{justify-content:space-between}}
+@media(max-width:767px){.tp{font-size:16px;padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}.tp section{padding:56px 20px}
+.tp .quote{padding:20px}.tp .quote .row{grid-template-columns:minmax(0,1fr);gap:0}.tp .btns .btn{width:100%}
+.tp .facts,.tp .values.ico{grid-template-columns:minmax(0,1fr)}.tp .cta .meta{padding:16px;font-size:15px;gap:12px}.tp .cta .meta .ic{width:36px;height:36px}.tp .areas{gap:12px}.tp .area li{padding:10px;font-size:14px}.tp .stats{grid-template-columns:1fr 1fr}.tp .gal{grid-template-columns:1fr 1fr}.tp .gal figure:first-child{grid-column:1/3}
+.tp .tabs button,.tp .seg button{flex:1 1 100%}
+.tp .bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--barbg,var(--a));padding-bottom:env(safe-area-inset-bottom,0px)}
+.tp .bar a{display:flex;align-items:center;justify-content:center;min-height:52px;color:var(--baron,var(--on));text-decoration:none;font:700 15px var(--body);border-left:1px solid rgba(127,127,127,.35)}.tp .bar a:first-child{border-left:0}
+.sf .in{grid-template-columns:minmax(0,1fr);padding-bottom:96px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tp *{transition:none!important}}
+
+.b-5-sky{--bg:#fff}
+.t-5-sky,.b-5-sky .sh,.b-5-sky .sf{--body:"Nunito Sans",Arial,sans-serif;--head:"Nunito Sans",Arial,sans-serif;--ink:#1c2430;--hc:#4d6a3b;--a:#a67452;--on:#fff;--link:#a67452;--line:#cfd8e3;--r:24px;--rb:999px;--ri:14px;--foot:#4d6a3b}
+.t-5-sky h1{font-size:clamp(34px,4.6vw,62px);font-weight:800;letter-spacing:-.02em}
+.t-5-sky h1 em{font-style:normal;background:linear-gradient(transparent 62%,#a67452 62%)}
+.t-5-sky h2{font-size:clamp(27px,2.9vw,40px);font-weight:800;letter-spacing:-.015em}
+.t-5-sky .hero{background:#e0e6ed;border-radius:0 0 48px 48px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-block:64px}
+.t-5-sky .hero .lead{font-size:19px}
+.t-5-sky .pick{background:#fff;border-radius:24px;padding:26px;box-shadow:0 18px 50px rgba(18,33,63,.12)}
+.t-5-sky .pick .pl{font-weight:800;color:var(--hc);margin:0 0 12px;font-size:18px}
+.t-5-sky .seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.t-5-sky .pick ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.t-5-sky .pick li a{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:14px 18px;border-radius:16px;background:#f7f2ec;text-decoration:none;color:inherit}
+.t-5-sky .pick li a:hover{background:#e0e6ed}.t-5-sky .pick h3{font-size:17px;margin:0}.t-5-sky .pick p{display:none}.t-5-sky .pick .go{color:var(--a);font-size:20px}
+.t-5-sky .pick .btn{width:100%;margin-top:16px}
+.t-5-sky .hero .call{margin:18px 0 0;font-size:16px}
+.t-5-sky .art{position:relative;padding-bottom:30px}.t-5-sky .art .big{aspect-ratio:5/4;border-radius:16px;overflow:hidden;box-shadow:0 22px 56px rgba(18,33,63,.16)}.t-5-sky .art .big img{object-position:center 30%}
+.t-5-sky .art .sm{position:absolute;right:-10px;bottom:-10px;width:36%;aspect-ratio:1/1;border-radius:16px;overflow:hidden;border:8px solid #e0e6ed}
+.t-5-sky .art .chip{position:absolute;left:18px;top:18px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;background:#fff;border-radius:999px;padding:10px 20px;font-weight:800;font-size:15px;color:#4d6a3b;box-shadow:0 10px 26px rgba(18,33,63,.16)}
+.t-5-sky section.strip{padding-block:40px 0}.t-5-sky .trust li{background:#f7f2ec;border-radius:20px;padding:18px 20px}
+.t-5-sky .bub{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.t-5-sky .bub li{border:2px solid var(--line);border-radius:24px}.t-5-sky .bub a{display:grid;grid-template-columns:1fr auto;gap:12px;padding:24px;text-decoration:none;color:inherit}
+.t-5-sky .bub p{margin:0;font-size:16px}.t-5-sky .bub .go{color:var(--a);font-size:22px}.t-5-sky .bub li:hover{border-color:var(--a)}
+.t-5-sky section.soft{background:#f7f2ec;border-radius:48px;margin:0 max(12px,calc(50vw - 660px))}
+@media(min-width:1024px){.t-5-sky section.soft{padding-inline:max(24px,calc(max(24px,calc(50vw - 590px)) - max(12px,calc(50vw - 660px))))}}  /* inset band: take its margin off the page padding, so its content is as wide as every other band (Oliver 2026-12-09) */
+.t-5-sky .split .ph,.t-5-sky .faq .fill{border-radius:16px}
+.t-5-sky .steps .n{background:#a67452;color:#4d6a3b;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:18px}
+.t-5-sky .revs.one{grid-template-columns:minmax(0,1fr);max-width:760px;margin-inline:auto}.t-5-sky .revs.one .rev{padding:36px;text-align:center;align-items:center}
+.t-5-sky .revs.one blockquote{font-size:21px}.t-5-sky .snav{justify-content:center}.t-5-sky .rv .head,.t-5-sky .rv .btns{text-align:center;margin-inline:auto;justify-content:center}
+.t-5-sky .stats li{position:relative;background:#fff;border-radius:20px;padding:22px 20px 22px 92px;text-align:left;display:flex;flex-direction:column;justify-content:center;min-height:98px}.t-5-sky .stats b{color:var(--a);font-weight:800;font-size:38px}.t-5-sky .stats b .ic{position:absolute;left:22px;top:50%;margin:-27px 0 0}.t-5-sky .stats span{font-size:15px;line-height:1.3}
+@media(max-width:1023px){.t-5-sky .stats{grid-template-columns:1fr 1fr}}@media(max-width:767px){.t-5-sky .stats{grid-template-columns:minmax(0,1fr);gap:12px}}
+.t-5-sky .gal figure{border-radius:16px}
+.t-5-sky section.quoteband{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.t-5-sky .quote{border:2px solid var(--line);box-shadow:0 18px 50px rgba(18,33,63,.08)}
+.t-5-sky details{border:2px solid var(--line)!important;border-radius:18px;margin-bottom:10px;padding:0 22px}.t-5-sky details div{padding-right:0}
+.t-5-sky section.cta{background:#a67452;color:#eef2f8;--hc:#fff;--focus:#fff;border-radius:48px 48px 0 0}
+.t-5-sky .cta .btn.p{background:#a67452;color:#4d6a3b;border-color:#a67452}.t-5-sky .cta .btn.s{color:#fff;border-color:#fff}
+@media(max-width:1023px){.t-5-sky .hero,.t-5-sky section.quoteband{grid-template-columns:minmax(0,1fr);gap:32px}.t-5-sky .bub{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:767px){.t-5-sky .hero{border-radius:0 0 28px 28px}.t-5-sky .art .big{border-radius:14px}.t-5-sky .art .sm{right:0;border-width:6px}.t-5-sky .art .chip{font-size:13px;padding:8px 14px;left:12px;top:12px}.t-5-sky section.soft{border-radius:28px;margin-inline:8px;padding-inline:14px}.t-5-sky section.cta{border-radius:28px 28px 0 0}.t-5-sky .trust{grid-template-columns:1fr 1fr;gap:10px}}
+@media(max-width:767px){.t-5-sky h2{font-size:24px}}
+.t-5-sky .hero{background:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.6px) 0 0/22px 22px,radial-gradient(circle at 88% 12%,rgba(166,116,82,.22),transparent 42%),linear-gradient(135deg,#a67452 0%,#7a6f46 55%,#4d6a3b 100%)}
+.t-5-sky .hero h1,.t-5-sky .hero .call,.t-5-sky .hero .call a{color:#fff}.t-5-sky .hero h1 em{background:linear-gradient(transparent 70%,rgba(166,116,82,.55) 70%)}
+.t-5-sky .hero .lead,.t-5-sky .hero>div>p{color:#e3eaf4}
+.t-5-sky .hero .btn.p{background:#fff;color:#4d6a3b;border-color:#fff}.t-5-sky .hero .btn.s{color:#fff;border-color:#fff}
+.t-5-sky .trust li{display:flex;align-items:center;gap:14px;background:#fff;box-shadow:0 8px 24px rgba(77,106,59,.10);border:1px solid #e3e8ef}
+.t-5-sky .trust .ti{flex:none;width:44px;height:44px;border-radius:50%;background:#e8eef6;color:#a67452;display:grid;place-items:center}.t-5-sky .trust .ti svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.t-5-sky section.why{padding-bottom:48px}.t-5-sky section.why+section{padding-top:48px}.t-5-sky section:has(>.gal){padding-bottom:48px}.t-5-sky section:has(>.gal)+section{padding-top:48px}
+.t-5-sky .panel{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr;gap:28px 56px;align-items:start}
+.t-5-sky .panel .tph{grid-row:1/3;align-self:stretch;margin:0;border-radius:16px;overflow:hidden;min-height:380px;position:relative}.t-5-sky .panel .tph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.t-5-sky .panel .intro h2{max-width:18ch}
+.t-5-sky .split.flip{align-items:stretch}.t-5-sky .split.flip .ph.tall{max-width:none;aspect-ratio:auto;min-height:440px;position:relative}.t-5-sky .split.flip .ph.tall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.t-5-sky .stats{gap:0;background:#fff;border-radius:20px;box-shadow:0 8px 24px rgba(77,106,59,.08);padding:30px 0}
+.t-5-sky .stats li{background:none;border-radius:0;padding:4px 24px;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center}.t-5-sky .stats li+li{border-left:1px solid #eadfd2}
+.t-5-sky .stats b{font-size:44px;line-height:1;letter-spacing:-.02em}.t-5-sky .stats b .ic{display:none}.t-5-sky .stats span{margin-top:10px;font-size:15px;line-height:1.35;color:#46505f;max-width:24ch}
+@media(max-width:1023px){.t-5-sky .stats{grid-template-columns:1fr 1fr;padding:0}.t-5-sky .stats li{padding:24px 12px}.t-5-sky .stats li+li{border-left:0}.t-5-sky .stats li:nth-child(even){border-left:1px solid #eadfd2}.t-5-sky .stats li:nth-child(n+3){border-top:1px solid #eadfd2}}@media(max-width:767px){.t-5-sky .stats b{font-size:36px}}
+.t-5-sky .areas{max-width:none}.t-5-sky .area.tw{grid-template-columns:minmax(0,1fr)}.t-5-sky .area.tw a{min-height:43px}
+.t-5-sky .area.tw li{padding:0;border:0;background:none}.t-5-sky .area.tw a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:var(--rb);background:#a67452;color:#fff;font-weight:700;text-decoration:none}.t-5-sky .area.tw a:hover{background:#4d6a3b}
+.t-5-sky .area.ct li{background:#fff}
+@media(min-width:1024px){.t-5-sky section.soft{padding-inline:calc(max(24px,calc(50vw - 590px)) - max(12px,calc(50vw - 660px)))}}
+.t-5-sky .trust li>span{min-width:0}
+@media(max-width:767px){.t-5-sky .trust li{gap:10px;padding:14px 12px;min-width:0}.t-5-sky .trust .ti{width:36px;height:36px}.t-5-sky .trust .ti svg{width:18px;height:18px}.t-5-sky .trust b{font-size:19px}}
+@media(max-width:1023px){.t-5-sky .panel{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.t-5-sky .panel .tph{grid-row:auto;min-height:260px}.t-5-sky .split.flip .ph.tall{min-height:320px}}
+
+@media(max-width:400px){.t-5-sky .trust .ti{display:none}}
+.tp .hero h1.lg{font-size:clamp(28px,3.5vw,48px)}@media(max-width:767px){.tp .hero h1.lg{font-size:24px}}
+.tp .stats.lg b{font-size:clamp(26px,2.6vw,36px);white-space:normal;overflow-wrap:normal;word-break:keep-all}@media(max-width:767px){.tp .stats.lg b{font-size:22px}}
+.tp.tp section.quoteband{align-items:stretch}.tp .qph{border-radius:16px;overflow:hidden;position:relative;min-height:320px}.tp .qph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp .stats{grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}
+.tp .areas.stack{grid-template-columns:minmax(0,1fr);max-width:none}.tp .areas.stack .area.ct{display:flex;flex-wrap:wrap;gap:8px}
+.tp .areas.stack .area:not(.ct){grid-template-columns:1fr 1fr}
+.tp .area.tw span{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:var(--rb);border:1.5px solid var(--a);font-weight:700}
+.sh.dl{--shbg:#4d6a3b;--shink:#fff}.sh.dl .tel,.sh.dl nav a{color:#fff}.sh .tel{text-decoration:none}
+.tp .tabsec:not([data-tabs]) .panel+.panel{margin-top:56px}
+@media(max-width:767px){.tp .stats{grid-template-columns:repeat(min(var(--n,4),2),minmax(0,1fr))}.tp .areas.stack .area:not(.ct){grid-template-columns:1fr 1fr}}
+.tp section.join{padding-top:0}@media(min-width:768px){.tp section.join{margin-top:-28px}}.tp .bar a{flex-direction:column;gap:3px;min-height:58px;font:700 12px/1 var(--body);letter-spacing:.05em;text-transform:uppercase;color:#fff!important}.tp .bar svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tp .crumb{font-size:14px;margin:0 0 14px;opacity:.9}.tp .crumb a{color:inherit}
+.tp .feat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tp .feat li{display:flex;gap:14px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:var(--r);background:var(--card,transparent)}
+.tp .feat h3{margin:0 0 6px;font-size:19px}.tp .feat p{margin:0;font-size:16px}
+.tp .qsec{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:stretch}.tp .qsec>div:first-child p{font-size:19px}
+.tp .fillcol{display:flex;flex-direction:column}.tp .fillcol .fill{flex:1;min-height:240px;margin-top:24px;border-radius:var(--r);overflow:hidden;position:relative}
+.tp .fillcol .fill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp .after{margin-top:18px}
+@media(min-width:1024px){.tp ul.cards.three,.tp ul.bub.three{grid-template-columns:repeat(3,1fr)}}
+.tp[data-template^=service] h1,.tp[data-template^=location] h1{font-size:clamp(23px,3.5vw,50px)}
+.t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:clamp(19px,2.6vw,38px)}
+@media(max-width:359px){.t-8-pop.tp[data-template^=service] h1,.t-8-pop.tp[data-template^=location] h1{font-size:16.5px}.tp.tp.tp .ih.side h1{font-size:18px}}
+@media(max-width:480px){.t-8-pop.tp[data-template^=service] h1 em,.t-8-pop.tp[data-template^=location] h1 em{font-size:.7em}}
+.tp .feat.one{grid-template-columns:minmax(0,1fr);gap:18px;margin-top:22px}.tp .feat.one li{border:0;padding:0;background:none}
+.tp .split.st{align-items:stretch}.tp .split>.ph{width:100%}/* a tall text column must not push a 4:3 photo wider than its column (second-client test, 2026-12-10) */
+.tp .split.st .ph{aspect-ratio:auto;min-height:320px;position:relative}.tp .split.st .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp .rate{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:0 0 16px}.tp .rate a{font-weight:700}.tp .hrs{font-size:15px;margin:14px 0 0}
+.tp section.ih{padding-block:60px}.tp .ih .lead{font-size:18px;max-width:58ch}.tp .ih h1{margin-bottom:14px}
+.tp .ih.dark{background:var(--foot,#1c2430);color:#e8edf3;--hc:#fff;--link:#fff;--focus:#fff}.tp .ih.dark h1{color:#fff}
+.tp .ih.dark .btn.s{color:#fff;border-color:rgba(255,255,255,.8)}.tp .ih.dark a:not(.btn){color:#fff}.tp .ih.dark .ic{background:rgba(255,255,255,.14);color:#fff}
+.tp .ih.form{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center}
+.tp .ih .chips{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;max-width:540px}
+.tp .ih .chips li{display:flex;gap:12px;align-items:center;font-size:14px;line-height:1.3}.tp .ih .chips b{display:block;font-size:17px}
+.tp .ih.dark .qcol{color:var(--ink);--hc:var(--foot,#1c2430);--link:var(--foot,#1c2430);--focus:var(--foot,#1c2430)}.tp .ih.dark .qcol a:not(.btn){color:inherit}
+.tp .ih .qcol .proof{background:#fff;color:var(--ink)}
+.tp .ih.side h1{color:var(--ink,#1c2430)}.tp.tp .ih.side h1{font-size:clamp(23px,2.7vw,38px)}.tp .ih.dark .rate .stars{color:#fff}.tp .ih.dark .qcol .stars{color:var(--star,var(--a))}
+.t-11-panel .ih.dark h1 em{color:inherit}.t-8-pop .ih.dark .btn.p{background:#35d0c0;color:#171a21}
+.tp .ih.center{position:relative;overflow:hidden;text-align:center;padding-block:76px}.tp .ih.center .bgp{position:absolute;inset:0}.tp .ih.center .bgp img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.tp .ih.center:before{content:"";position:absolute;inset:0;z-index:1;background:color-mix(in srgb,var(--foot,#1c2430) 82%,transparent)}
+.tp .ih.center .in{position:relative;z-index:2;max-width:840px;margin-inline:auto}.tp .ih.center h1 em{margin-inline:auto}
+.t-7-ledger.tp .stats b{font-size:clamp(24px,2.4vw,32px)}.tp .ih.center .lead{margin-inline:auto}.tp .ih.center .btns,.tp .ih.center .rate{justify-content:center}
+.tp .ih.side{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:color-mix(in srgb,var(--tick,var(--a)) 9%,#fff)}
+.tp .ih.side .ph{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden}.tp .ih.side .ph img{width:100%;height:100%;object-fit:cover}
+.t-11-panel section.cta{background:var(--foot);color:#f1e4e0;--hc:#fff;--focus:#fff}.t-11-panel .cta a{color:#fff}.t-11-panel .cta .btn.s{color:#fff;border-color:#fff}.t-11-panel .cta .btn.p{color:var(--on)}.tp .panel .intro .btns{margin-top:20px}
+@media(max-width:1023px){.tp .ih.form,.tp .ih.side{grid-template-columns:minmax(0,1fr);gap:32px}.tp section.ih{padding-block:44px}.tp .split.st .ph{aspect-ratio:4/3;min-height:0}.tp .feat{grid-template-columns:1fr 1fr}.tp .feat.one{grid-template-columns:minmax(0,1fr)}.tp .qsec{grid-template-columns:minmax(0,1fr);gap:28px}.tp .fillcol .fill{display:none}}
+@media(max-width:767px){.tp .feat{grid-template-columns:minmax(0,1fr)}.tp .feat li{padding:18px}}
+.tp section.join{padding-top:0}@media(min-width:768px){.tp section.join{margin-top:-28px}}.tp[data-template^=service] .panel,.tp[data-template^=location] .panel{grid-template-rows:none;align-items:center}</style><style data-nolone-wrap>.tp :where(h1,h2,h3,h4,h5,li,dt,dd,figcaption,small,label,blockquote,strong,b,em,span,a,div){text-wrap:balance}.tp :where(p){text-wrap:pretty}</style></head><body class="b-5-sky"><div class="note">Sky layout, service page, in the template's font (Nunito Sans) and Dr. Erskine's colours. Not live. Words from Dr. Yusuf Erskine, DO's live his Integrative Osteopathy page. Facts and photos from its client file.</div><header class="sh"><div class="in"><img src="img/logo.svg" alt="Dr. Yusuf Erskine, DO logo" width="288" height="40"><nav aria-label="Main"><a href="https://drerskine.com/">Home</a><a href="#services">Services</a><a href="https://drerskine.com/about/">About</a><a href="https://drerskine.com/integrative-services/">FAQs</a><a href="https://drerskine.com/contact/">Contact</a></nav><a class="tel" href="tel:707-829-5455">(707) 829-5455</a><a class="go" href="#quote">Ask About a Visit</a></div></header><main><div class="tp t-5-sky" data-template="service@5-sky">
+<section class="ih form dark"><div><p class="crumb"><a href="https://drerskine.com/">Home</a> / Integrative Osteopathy / Sebastopol, CA</p><h1>Integrative Osteopathy <em>in Sebastopol, CA</em></h1><div class="rate"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><a href="https://www.google.com/maps/search/?api=1&query=Dr.+Yusuf+Erskine+DO+1346+High+School+Rd+Sebastopol+CA">5.0 from 3 Google reviews</a></div><p class="lead">Gentle, hands-on osteopathic treatment from a residency-trained osteopathic physician, fitted to you after a careful evaluation.</p><div class="btns"><a class="btn p" href="tel:707-829-5455">Call (707) 829-5455</a></div><p class="hrs">A concierge practice, open two days a week.</p><ul class="chips"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z"/></svg></i><span><b>5.0 ★</b>Google rating</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span><b>Since 1992</b>Practicing in Sebastopol</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></i><span><b>DO</b>Osteopathic physician</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 1.8 3-.1.9 2.9 2.4 1.7-1 2.8 1 2.8-2.4 1.7-.9 2.9-3-.1L12 22l-2.4-1.8-3 .1-.9-2.9-2.4-1.7 1-2.8-1-2.8 2.4-1.7.9-2.9 3 .1z"/><path d="m9 12 2 2 4-4"/></svg></i><span><b>UCSF</b>Residency trained</span></li></ul></div><div class="qcol"><form class="quote" id="quote" data-quote novalidate><h2>Ask About a Visit</h2><p class="fh">Tell us a little about what brings you in, and the practice will reply.</p><div class="qs1" hidden><p class="ql">What do you need? Step 1 of 2</p><div class="opts"><button type="button" data-v="Osteopathy">Osteopathy</button><button type="button" data-v="Homeopathy">Homeopathy</button><button type="button" data-v="Movement">Movement</button></div></div><div class="qs2"><p class="qback" hidden><button type="button">Back</button><span>Step 2 of 2</span></p><div class="row"><div class="f"><label for="q-name">Name</label><input id="q-name" autocomplete="name"></div><div class="f"><label for="q-phone">Phone</label><input id="q-phone" type="tel" autocomplete="tel"></div></div><div class="f"><label for="q-svc">Service</label><select id="q-svc"><option>Osteopathy</option><option>Homeopathy</option><option>Movement</option></select></div><button type="submit">Send My Message</button><p class="sm">Sample only. The real form is the site's own form, which stays as it is.</p><p class="done" id="qdone" hidden>Sample form: nothing was sent.</p></div></form><div class="proof"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><b>5.0 from 3 Google reviews</b><p>“I highly recommend him for Osteopathic treatment.” Sarah S.</p></div></div></section>
+<section id="services"><div class="head"><h2>What Osteopathic Care Includes</h2><p>Every treatment is fitted to the person, and guided by evaluation.</p></div><ul class="feat"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></i><div><h3>Careful Evaluation</h3><p>Your health and history come first, before any treatment.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.5 5.4-1.5 6 0M15 10h3M15 14h3"/></svg></i><div><h3>Assessment by Touch</h3><p>Fluid motion, tissue texture, structure and movement.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></i><div><h3>Gentle Techniques</h3><p>Non-invasive care that supports the body rather than forcing it.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></i><div><h3>Homeopathy Too</h3><p>Classical homeopathy, often used alongside osteopathy.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/></svg></i><div><h3>Movement at Home</h3><p>O.N.E. Yoga classes to keep moving between visits.</p></div></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i><div><h3>A Physician's Care</h3><p>A Doctor of Osteopathic Medicine, practicing since 1992.</p></div></li></ul><div class="btns"><a class="btn p" href="#quote">Ask About a Visit</a></div></section>
+<section class="soft"><div class="split"><div class="ph"><img src="img/office.jpg" srcset="img/office-480.jpg 480w, img/office.jpg 1199w" sizes="(max-width:359px) 280px, (max-width:399px) 320px, (max-width:439px) 360px, (max-width:479px) 400px, (max-width:519px) 440px, (max-width:1023px) 930px, 560px" alt="Dr. Erskine at the treatment table in his office" width="1199" height="1312" style="object-position:50% 30%" loading="lazy"></div><div><h2>Osteopathy and Homeopathy Together</h2><p>Dr. Yusuf Erskine is a residency-trained family practice osteopathic physician. He opened his practice in Sebastopol in 1992 and joins osteopathic medicine with classical homeopathy.</p><ul class="facts ico"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg></i><span>Doctor of Osteopathic Medicine (DO)</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 1.8 3-.1.9 2.9 2.4 1.7-1 2.8 1 2.8-2.4 1.7-.9 2.9-3-.1L12 22l-2.4-1.8-3 .1-.9-2.9-2.4-1.7 1-2.8-1-2.8 2.4-1.7.9-2.9 3 .1z"/><path d="m9 12 2 2 4-4"/></svg></i><span>Three-year UCSF-based Family Practice Residency</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i><span>Practicing in Sebastopol since 1992</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span>1346 High School Rd, Sebastopol</span></li></ul><div class="btns"><a class="btn p" href="tel:707-829-5455">Call (707) 829-5455</a></div></div></div></section>
+<section><div class="panel"><div class="intro"><h2>How a Visit Works</h2><p>Each treatment is individual, and guided by evaluation.</p><div class="btns"><a class="btn p" href="#quote">Ask About a Visit</a></div></div><ol class="steps"><li><span class="n">1</span><div><h3>Your History</h3><p>A thoughtful evaluation of your health and history.</p></div></li><li><span class="n">2</span><div><h3>Assessment by Touch</h3><p>Fluid motion, tissue texture, structure and movement.</p></div></li><li><span class="n">3</span><div><h3>Gentle Treatment</h3><p>Non-invasive techniques help restricted areas release.</p></div></li><li><span class="n">4</span><div><h3>Your Own Plan</h3><p>Each session follows what your evaluation shows.</p></div></li></ol></div></section>
+<section class="rv join"><div class="head rvc"><h2>What Patients Say</h2><p>5.0 stars from 3 reviews on Google.</p></div><div class="revs" data-slider><figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Dr. Erskine is an excellent osteopathic doctor, with particular expertise in head trauma. There was a significant improvement immediately.</blockquote><figcaption>Kristina B.<span>Google review</span></figcaption></figure><figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>My family and I have been patients of Dr. Erskine for approximately 27 years.</blockquote><figcaption>Judy B.<span>Google review</span></figcaption></figure><figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Dr. ERSKINE, DO, is an excellent doctor, I&#x27;ve been seeing him for over a year and am so glad I found him. I highly recommend him for Osteopathic treatment.</blockquote><figcaption>Sarah S.<span>Google review</span></figcaption></figure></div><div class="snav" hidden><button type="button" data-d="-1">Previous</button><span class="cnt" aria-live="polite"></span><button type="button" data-d="1">Next</button></div><div class="btns c"><a class="btn s" href="https://www.google.com/maps/search/?api=1&query=Dr.+Yusuf+Erskine+DO+1346+High+School+Rd+Sebastopol+CA">Read All Reviews</a></div></section>
+<section class="soft"><div class="split flip"><div><h2>Techniques Dr. Erskine Uses</h2><p>Chosen for each patient, with one aim: to restore balance, continuity and freedom.</p><ul class="facts ico"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.5 5.4-1.5 6 0M15 10h3M15 14h3"/></svg></i><span>Cranial osteopathy</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></i><span>Myofascial release</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></i><span>Visceral and lymphatic techniques</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></i><span>Muscle energy and counterstrain</span></li></ul><div class="btns"><a class="btn p" href="#quote">Ask About a Visit</a></div></div><div class="ph"><img src="img/cranial.jpg" srcset="img/cranial-480.jpg 480w, img/cranial.jpg 650w" sizes="(max-width:359px) 280px, (max-width:399px) 320px, (max-width:439px) 360px, (max-width:479px) 400px, (max-width:519px) 440px, (max-width:1023px) 650px, 560px" alt="Hands-on cranial osteopathic treatment on a patient lying on a table" width="650" height="500" style="object-position:50% 50%" loading="lazy"></div></div></section>
+<section><div class="head"><h2>Related Services</h2></div><ul class="bub three"><li data-g="new"><a href="https://drerskine.com/integrative-services/homeopathic-medical-care/"><span class="tx"><h3>Homeopathic Medical Care</h3><p>Classical homeopathy for the whole person.</p></span><span class="go" aria-hidden="true">→</span></a></li><li data-g="new"><a href="https://drerskine.com/integrative-services/o-n-e-yoga/"><span class="tx"><h3>O.N.E. Yoga</h3><p>Live online classes and on-demand videos.</p></span><span class="go" aria-hidden="true">→</span></a></li><li data-g="new"><a href="https://drerskine.com/about/"><span class="tx"><h3>About Dr. Erskine</h3><p>Training, background and approach.</p></span><span class="go" aria-hidden="true">→</span></a></li></ul></section>
+<section class="join"><div class="faq"><div><h2>Integrative Osteopathy FAQs</h2><p class="cap">Still have a question? Call <a href="tel:707-829-5455">(707) 829-5455</a>.</p><div class="fill"><img src="img/skull.jpg" srcset="img/skull-480.jpg 480w, img/skull.jpg 948w" sizes="(max-width:359px) 1px, (max-width:399px) 1px, (max-width:439px) 1px, (max-width:479px) 1px, (max-width:519px) 1px, (max-width:559px) 1px, (max-width:599px) 1px, (max-width:639px) 1px, (max-width:679px) 1px, (max-width:719px) 1px, (max-width:759px) 1px, (max-width:767px) 1px, (max-width:799px) 1px, (max-width:839px) 1px, (max-width:879px) 1px, (max-width:919px) 1px, (max-width:959px) 1px, (max-width:999px) 1px, (max-width:1023px) 1px, 470px" alt="Dr. Yusuf Erskine holding an anatomical skull model" width="948" height="1142" style="object-position:50% 30%" loading="lazy"></div></div><div class="qa"><details open><summary>Is the Treatment Forceful?</summary><div><p>No. The techniques are gentle and non-invasive. They support the body's own healing rather than imposing force.</p></div></details><details><summary>What Happens at the First Visit?</summary><div><p>Dr. Erskine evaluates your health and history, then assesses the body by touch before any treatment.</p></div></details><details><summary>What Does Osteopathy Work On?</summary><div><p>Areas affected by injury or trauma, recent conditions and long-term illness. Each plan follows your own evaluation.</p></div></details><details><summary>Does Dr. Erskine Offer Homeopathy Too?</summary><div><p>Yes. He joins osteopathic medicine with classical homeopathy.</p></div></details><details><summary>When Does He See Patients?</summary><div><p>Two days a week, as a concierge practice in Sebastopol. Call (707) 829-5455 to ask about a visit.</p></div></details></div></div></section>
+<section class="cta"><div><h2>Ask About an Osteopathic Visit</h2><p>Call or send a short message. Dr. Erskine sees patients two days a week.</p><div class="btns"><a class="btn p" href="tel:707-829-5455">Call (707) 829-5455</a><a class="btn s" href="#quote">Ask About a Visit</a></div></div><ul class="meta"><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span>Two days a week</span></li><li><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span>Our practice: 1346 High School Rd, Sebastopol, CA 95472</span></li></ul></section>
+<dialog class="lb" aria-label="Photo"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><button type="button">Close</button></dialog><div class="bar"><a href="tel:707-829-5455"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Call now</span></a><a href="#quote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Free quote</span></a></div></div></main><footer class="sf"><div class="in"><span class="tag">Stand-in footer. The real footer stays as it is.</span><div><b>Dr. Yusuf Erskine, DO</b>1346 High School Rd, Sebastopol, CA 95472</div><div><b>Contact</b>(707) 829-5455</div><div><b>Hours</b>Concierge practice<br>Two days a week</div></div></footer><script>(function(){var r=document.querySelector('.tp');if(!r)return;function $(s,c){return (c||r).querySelector(s)}function $$(s,c){return [].slice.call((c||r).querySelectorAll(s))}
+var f=$('[data-quote]');if(f){var s1=$('.qs1',f),s2=$('.qs2',f),sel=$('select',f),bk=$('.qback',f);
+var step=function(n,focus){s1.hidden=n!==1;s2.hidden=n!==2;if(n===2&&focus!==false)$('#q-name',f).focus({preventScroll:true});};bk.hidden=false;step(1);
+s1.addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;sel.value=b.getAttribute('data-v');step(2);});
+$('button',bk).addEventListener('click',function(){step(1);$('button',s1).focus();});
+f.addEventListener('submit',function(e){e.preventDefault();$('#qdone',f).hidden=false;});}
+$$('[data-tabs]').forEach(function(w){var tl=$('.tabs',w),tabs=$$('[role=tab]',tl);function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+tl.hidden=false;w.classList.add('tabbed');show(tabs[0]);tl.addEventListener('click',function(e){var t=e.target.closest('[role=tab]');if(t)show(t);});
+tl.addEventListener('keydown',function(e){var i=tabs.indexOf(document.activeElement),d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(i<0||!d)return;e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];show(n);n.focus();});});
+var tc=$('[data-towncheck]');if(tc)tc.addEventListener('submit',function(e){e.preventDefault();var v=$('input',tc).value.trim().toLowerCase(),y=$('[data-yes]',tc),n=$('[data-no]',tc),hit=null;
+$$('datalist option',tc).forEach(function(o){if(v&&o.value.toLowerCase()===v)hit=o.value;});if(hit)$('[data-town]',y).textContent=hit;y.hidden=!hit;n.hidden=!!hit;});
+var g=$('[data-lightbox]'),d=$('dialog.lb');if(g&&d&&d.showModal){g.classList.add('zoom');var big=$('img',d);$$('figure',g).forEach(function(fg){fg.tabIndex=0;fg.setAttribute('role','button');
+function open(){var im=$('img',fg);big.src=im.currentSrc||im.src;big.alt=im.alt;d.showModal();}fg.addEventListener('click',open);fg.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+d.addEventListener('click',function(e){if(e.target===d||e.target.closest('button'))d.close();});}
+var sb=$('[data-search]');if(sb){var items=$$('[data-k]',document.getElementById(sb.getAttribute('data-search'))),none=$('[data-nomatch]');
+sb.addEventListener('input',function(){var v=sb.value.trim().toLowerCase(),c=0;items.forEach(function(li){var on=!v||li.getAttribute('data-k').indexOf(v)>-1;li.hidden=!on;if(on)c++;});none.hidden=c>0;});}
+var sl=$('[data-slider]');if(sl){var figs=$$('figure',sl),nav=$('.snav'),cnt=$('.cnt',nav),i=0;var go=function(n){i=(n+figs.length)%figs.length;figs.forEach(function(x,k){x.hidden=k!==i;});cnt.textContent=(i+1)+' / '+figs.length;};
+sl.classList.add('one');nav.hidden=false;go(0);nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b)go(i+Number(b.getAttribute('data-d')));});}
+var sg=$('.seg');if(sg){var bs=$$('button',sg),list=$$('[data-g]',document.getElementById(sg.getAttribute('data-for')));var pick=function(b){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b);});var k=b.getAttribute('data-pick');list.forEach(function(li){li.hidden=li.getAttribute('data-g')!==k;});};
+sg.hidden=false;pick(bs[0]);sg.addEventListener('click',function(e){var b=e.target.closest('button');if(b)pick(b);});}
+var th=$('[data-thumbs]');if(th){var main=$('#heroimg');th.hidden=false;var tb=$$('button',th);var setp=function(b){tb.forEach(function(x){x.setAttribute('aria-pressed',x===b);});var im=$('img',b);main.src=im.getAttribute('data-full');main.alt=im.alt;};
+setp(tb[0]);th.addEventListener('click',function(e){var b=e.target.closest('button');if(b)setp(b);});}
+var ff=$('[data-faqfilter]');if(ff){var box=ff.closest('.ff'),qs=$$('.qa details'),nn=$('[data-none]',box);box.hidden=false;ff.addEventListener('input',function(){var v=ff.value.trim().toLowerCase(),c=0;qs.forEach(function(q){var on=!v||q.textContent.toLowerCase().indexOf(v)>-1;q.hidden=!on;if(on)c++;});nn.hidden=c>0;});}
+})();document.querySelectorAll('form[data-plain]').forEach(function(f){f.addEventListener('submit',function(x){x.preventDefault();f.querySelector('.done').hidden=false;});});</script><style data-nolone></style></body></html>
